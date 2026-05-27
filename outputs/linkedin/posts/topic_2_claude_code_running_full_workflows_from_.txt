@@ -1,0 +1,17 @@
+Everyone says AI coding tools are powerful. But they still assume you're sitting at a desk.
+
+I ran a full Claude Code workflow from my phone last Tuesday. No laptop. No desktop. Just a browser and a prompt.
+
+It scaffolded a feature, wrote the tests, and pushed a commit. I was on a train.
+
+That's not a party trick. That's a structural shift in what "being available to ship" actually means.
+
+Most people are optimizing their dev setup. The real unlock is removing the dependency on a setup entirely.
+
+Your best thinking doesn't happen at a desk. Your production environment shouldn't require one either.
+
+It's not about coding faster. It's about coding from anywhere your brain is actually working.
+
+I'm documenting the exact workflow I used — phone, Claude Code, zero friction.
+
+Comment "MOBILE" and I'll walk you through the setup.

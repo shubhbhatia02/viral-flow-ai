@@ -1,0 +1,19 @@
+Most people think Claude Code is a desktop tool. They're wrong.
+
+I ran it entirely from my phone for 3 days straight. Built a functional API integration, debugged a production issue at midnight, and shipped a working prototype — all without touching my laptop once.
+
+Here's what most people are missing.
+
+It's not about the interface. It's about the conversation layer.
+
+Claude Code doesn't need a keyboard shortcut or a second monitor. It needs clear context and a precise prompt. Your phone is perfectly capable of delivering both.
+
+The real unlock is how Claude holds context across a session. I gave it a codebase structure in one message, a bug description in the next, and it connected the dots without me repeating myself. That's not a desktop experience — that's a thinking partner that travels with you.
+
+I cut my debugging time by roughly 40% on those 3 days, not because I was at a desk, but because I was reachable the moment the problem appeared.
+
+The constraint was never the device. It was always whether you knew how to direct the model.
+
+Most developers are waiting to get back to their setup. The ones moving faster are working from wherever they are.
+
+If you want the exact prompting structure I used to make this work on mobile — comment "MOBILE" below and I'll share it.

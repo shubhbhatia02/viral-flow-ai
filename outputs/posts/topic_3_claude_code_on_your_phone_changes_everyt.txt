@@ -1,0 +1,19 @@
+Everyone is debating which AI coding tool is best on desktop.
+
+But here's what most people are missing — the real shift is happening on your phone.
+
+I ran Claude Code from my iPhone last week while waiting at an airport. Pushed a fix to production, reviewed a pull request, and scaffolded a new feature — in 40 minutes, no laptop in sight.
+
+That is not a party trick. That is a fundamental change in how development actually works.
+
+It's not about writing code faster. It's about removing the constraint that serious work requires a desk.
+
+The developers who figure this out early will not just be more productive. They will be unreachable — operating in pockets of time everyone else is wasting.
+
+Your commute is now a sprint. Your lunch break is a deployment window. Your 11pm idea does not have to wait until morning.
+
+The bottleneck was never skill. It was access.
+
+Claude Code on mobile just eliminated that bottleneck.
+
+If you want to see the exact setup I used — the tools, the workflow, the prompts — comment "MOBILE" below and I will send it over directly.

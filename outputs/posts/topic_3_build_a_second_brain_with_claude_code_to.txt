@@ -1,0 +1,15 @@
+Everyone is using Claude Code to write faster.
+
+But here's what they're missing — the real unlock is not speed. It's memory.
+
+I spent the past three weeks setting up Claude Code as a second brain for my entire workflow. Not just for coding. For decisions, research, system design, and pattern recognition across projects.
+
+The result? I cut context-switching time by roughly 60%. Instead of rebuilding mental models from scratch every morning, I walk into a session where Claude already knows my architecture, my preferences, and the reasoning behind every major call I made last month.
+
+It's not about generating code faster. It's about never losing your thinking again.
+
+Most people treat AI like a search engine — ask, get, forget. The ones winning right now are building persistent knowledge systems that compound over time.
+
+Your second brain does not have to live in Notion or Obsidian anymore.
+
+If you want to see exactly how I structured mine — the folder system, the prompt conventions, and the memory handoff protocol — comment "BRAIN" below and I'll walk you through the full setup.

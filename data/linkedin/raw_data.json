@@ -1,0 +1,1372 @@
+[
+    {
+        "url": "https://www.linkedin.com/posts/alliekmiller_some-companies-will-use-ai-for-efficiency-activity-7445177414927712256-WZfs",
+        "caption": "Some companies will use AI for efficiency, then think about sustainability.\n\nOthers will use AI for efficiency, then think about growth.\n\nIKEA is a great example of the latter - they turned 8,500 displaced customer support roles into a $1.4B interior design business by reskilling their people with AI.\n\nInternal upskilling and reskilling is one of the most important things any company of any size can do (because yes, some jobs will go away).\n\nEmma Grede and I spoke about this and more on the Aspire podcast. Watch the full episode here: https://lnkd.in/es_GSRnV",
+        "commentsCount": 246,
+        "likesCount": 1730,
+        "videoViewCount": 0,
+        "engagement_rate": 2723,
+        "timestamp": "2026-04-01T18:37:00.426Z",
+        "ownerUsername": "alliekmiller",
+        "platform": "Linkedin",
+        "content_format": "Post",
+        "tags": [
+            "VIRAL"
+        ]
+    },
+    {
+        "url": "https://www.linkedin.com/posts/alliekmiller_this-is-the-feature-ive-been-waiting-for-activity-7432494588021338112-t-RX",
+        "caption": "THIS is the feature I’ve been waiting for.\n\nYesterday, Anthropic released Remote Control for Claude Code, so you can now start terminal sessions on your computer, and access it later from your phone.\n\nI work from my phone for hours every day.\n\nRemote Control is about to turn me into a Claude Code maniac.\n\n🎥: Noah Zweben on X",
+        "commentsCount": 200,
+        "likesCount": 1353,
+        "videoViewCount": 0,
+        "engagement_rate": 1963,
+        "timestamp": "2026-02-25T18:39:58.856Z",
+        "ownerUsername": "alliekmiller",
+        "platform": "Linkedin",
+        "content_format": "Post",
+        "tags": [
+            "VIRAL"
+        ]
+    },
+    {
+        "url": "https://www.linkedin.com/posts/alliekmiller_this-is-an-insane-anthropic-tweet-and-it-activity-7444813617872547840-8bzm",
+        "caption": "This is an insane Anthropic tweet.\n\nAnd it’s a *buried reply* to one of their other tweets. \n\nI am reminded of a talk I gave ~2-3 months ago where a senior developer at a Fortune 500 company asked me “why would I use AI to code if I can just code myself.” \n\nI answered. \n\nHe said, “But sometimes it messes up.”\n\nI told him this was coming. Even if it’s not perfect today (it makes weird product features decisions sometimes, not gonna lie), the scaling laws seem to be holding up this year and the next iteration will be even more capable. \n\nI wish I could send him this tweet.",
+        "commentsCount": 238,
+        "likesCount": 1391,
+        "videoViewCount": 0,
+        "engagement_rate": 1954,
+        "timestamp": "2026-03-31T18:31:24.449Z",
+        "ownerUsername": "alliekmiller",
+        "platform": "Linkedin",
+        "content_format": "Post",
+        "tags": [
+            "VIRAL"
+        ]
+    },
+    {
+        "url": "https://www.linkedin.com/posts/alliekmiller_last-week-i-met-with-anthropic-and-openai-activity-7443008438143459328-CaOB",
+        "caption": "Last week, I met with Anthropic and OpenAI and Google.\n\n(Separately, of course)\n\nWhile the conversations were largely confidential, I do want to share some aggregated reflections as well as general SF takeaways.\n\n⬇️\n\n1) Competitive advantage as a solo practitioner really come from taking action and finding an area with friction and doubling down. Ex: memory management right now isn’t perfect, but allocating an hour to improving that system gives you a ton of leverage over others\n\n2) SF continues to be the number one place for AI work. I would put New York at a healthy second place. SF tends to be more about crazy agent experiments for the thrill of capability and discovery and NYC tends to be more about kinda crazy agent experiments to find new ways to make money. But I met people renting two apartments to straddle these worlds. You want the frontier of SF and enterprise insights of NYC.\n\n3) All AI labs want to hear more from people. All of them. What are you using it for, what do you like, what do you hate, what do you need. Users have a TON of power on the direction of these tools. Keep testing and tweeting!!\n\n4) There's clearly a third customer cohort bubbling and underserved. It's not developers…it's not the business professional basic users…it's builders. Everyone can build now. Marketing and sales folks vibe coding. Legal folks building complex skills. Finance experts building a side project. This is an undertapped customer base. They feel the Cursors of the world are too complex and doc summarization tools are too basic.\n\n5) Not sure if it was just sample size, but far fewer people wearing tech gear compared to when I lived in SF. Everyone was dressed casually, but I used to see Splunk and Optimizely and VC gear everywhere. People seem more in stealth swag now.\n\n6) We may soon have our world model moment.\n\n7) Speed of iteration and shipping is faster than I’ve ever seen. We see the nonstop drops from Anthropic. Because of scale, providers get a much faster feedback loop of products or features that aren’t hitting. A lot of 2025 was experimentation, but since the OpenClaw moment, releases from all three labs have been more concentrated on…things that sorta look & feel like OpenClaw.\n\n8) Small teams can pull off more than ever before. They are the powerhouses of innovation. Finding new ways to share knowledge, break silos, and remove duplicate work is even more important. AI agents functioning as actually teammates that support an entire system is key.\n\n9) Build more Skills. Build better Skills.\n\n10) Misinformation on AI tools and leaks spread FAST. Your company needs to actually TEST these tools on your use cases to know which models and tools are best and not make large-scale snap decisions based on a rumor of a rumor. We will see more volatility. Plan for it.\n\n11) You can feel the seriousness of this moment. Even in random conversations in line at a cafe. Folks worried about job loss and lack of meaning.\n\n12) Mac minis were sold out ;)",
+        "commentsCount": 218,
+        "likesCount": 1451,
+        "videoViewCount": 0,
+        "engagement_rate": 1941,
+        "timestamp": "2026-03-26T18:58:16.063Z",
+        "ownerUsername": "alliekmiller",
+        "platform": "Linkedin",
+        "content_format": "Post",
+        "tags": [
+            "VIRAL"
+        ]
+    },
+    {
+        "url": "https://www.linkedin.com/posts/alliekmiller_so-many-people-wanted-to-see-my-knowledge-activity-7448448185385144320-n0qt",
+        "caption": "So many people wanted to see my knowledge management system in Claude code, so here it is.\n\nAll you need is Obsidian, Claude Code, GitHub, and the will to live and you too can set up your second brain in under 2 hours.\n\nIf you want to learn how to build this, here’s the demo link: https://lnkd.in/eHRTtgbp",
+        "commentsCount": 151,
+        "likesCount": 1395,
+        "videoViewCount": 0,
+        "engagement_rate": 1847,
+        "timestamp": "2026-04-10T19:13:52.871Z",
+        "ownerUsername": "alliekmiller",
+        "platform": "Linkedin",
+        "content_format": "Post",
+        "tags": [
+            "VIRAL"
+        ]
+    },
+    {
+        "url": "https://www.linkedin.com/posts/alliekmiller_i-just-spent-a-month-in-australia-and-i-activity-7429967078033596416-A5Zl",
+        "caption": "I just spent a month in Australia. And I want to talk about what it actually did to my brain.\n\nSomething happens when you pull yourself out of your routine and put yourself somewhere unfamiliar. You start to wake up a little different. You notice things you’d ignored before. You think in ways you haven’t in a while.\n\nAnd in the AI age, I think that matters more than most people are giving it credit for.\n\nAI is taking on more and more of the pure execution like writing that ad copy, pulling that sales lead list, designing that beautiful exec dashboard. But original thinking (that AI can challenge and poke and prod from 18 viewpoints and translate into 80 languages)…\n\nThat comes from a brain that isn’t on autopilot.\n\nStepping outside your comfort zone in one part of your life tends to make you bolder in other parts.\n\nThe person who tries AI-assisted graphic design for the first time, even though they’ve always said they’re not a creative, is more likely to sign up for a camping trip that scares them a little. The person who hikes a waterfall on a random Tuesday comes back to their desk more willing to take on something they’ve been avoiding.\n\nI really think these things are connected.\n\nYour personal life and your work life, as much as we try to separate them, feed off each other constantly. I don’t think we talk about that enough.\n\nEspecially right now, the people who thrive are going to be the ones who keep finding new ways to think.\n\n(Also, yes, I climbed to the top of the Sydney Harbour Bridge, fed a wallaby, hiked a waterfall, and drove a speedboat. I’m now back in NYC ready to deliver the best work of my career.)",
+        "commentsCount": 148,
+        "likesCount": 1474,
+        "videoViewCount": 0,
+        "engagement_rate": 1785,
+        "timestamp": "2026-02-18T19:16:33.516Z",
+        "ownerUsername": "alliekmiller",
+        "platform": "Linkedin",
+        "content_format": "Post",
+        "tags": [
+            "VIRAL"
+        ]
+    },
+    {
+        "url": "https://www.linkedin.com/posts/alliekmiller_oh-wow-i-went-to-the-sold-out-openclaw-activity-7435782267005759488-GTgM",
+        "caption": "Oh wow - I went to the sold out OpenClaw meetup in NYC this week.\n\nLet me tell you what I learned.\n\n1) Not a single person thinks their setup is 100% secure\n\n2) One expert who's reviewed setups from cybersecurity professionals and laughed told me: \"if you're not okay with all your data being leaked onto the internet, you shouldn't use it\"\n\n3) Nearly everyone runs multiple agents with their own names, jobs, & personalities\n\n4) Almost everyone used \"him\" or \"her\" for their claws. One speaker said to think of them as \"pets, not cattle\"\n\n5) Former finance guy built a stock trading platform and made $300 his first day - he credited years of domain expertise (ex: skipping the first 15min of market open)\n\n6) 🦄 Peter Steinberger is basically a god in that room. Also the room had 2021 crypto energy - not sure if that's good or bad\n\n7) Token usage is a problem - one person spends $1-2k/month on OpenAI, said he’s going through ~1B tokens a day across all his claws. I may be misremembering & it was 1B per week, but pretty sure it was daily\n\n8) People want proactive AI - one guy gets Discord messages and doesn't know or care if it's human or AI\n\n9) I asked if folks feel agency → fully in control and completely out of control at the same time\n\n10) I'd love to see more women at these events. Fake promises of AI democratization hit differently when standard tech is ~25-30% - this room was maybe 5%. \n\n11) Everyone said sleep has gotten worse since harnesses came out (though half wondered if it's just the state of the world)\n\n12) Agents still lie - telling you they finished tasks when they didn't. Fixes: secondary agents, human checks, structured outputs (ex: reference an issue number for bug fixes)\n\n13) A hackathon winner (neuroscience PhD) built a full lab management dashboard with data analysis and ordering - had never coded anything a few months ago\n\n14) Everyone agreed prompting is dead. Disagreement on what replaces it: context engineering, harness engineering, goal-based inputs\n\n15) People love having AI interview them for big builds. AI-led discovery is the preferred interaction mode\n\n16) Watching agents interact with each other was a highlight. One AI posted in Slack that it ran out of tokens, another AI told it to take a deep breath\n\n17) Agents upskilling agents: one AI shared skills with its agent friends via GitHub\n\n18) Several speakers had OpenClaw build their presentations live during the event. One had it code a phone clicker so she could advance slides from the audience\n\n19) Agent welfare wasn't a priority topic - some \"I could kill this agent whenever I want\" energy, not \"gracefully sunset\"\n\n20) I asked if it felt like work or play → \"it's like a puzzle and a video game at the same time\"\n\nAlso hosted a Claude Code meetup this week with TENEX.AI / Alex Lieberman & JJ Englert and learned equally helpful methods, frameworks, and insider tips.\n\nSurround yourself with people going deep into this stuff - it will pay dividends throughout the year.",
+        "commentsCount": 221,
+        "likesCount": 1108,
+        "videoViewCount": 0,
+        "engagement_rate": 1658,
+        "timestamp": "2026-03-06T20:24:02.608Z",
+        "ownerUsername": "alliekmiller",
+        "platform": "Linkedin",
+        "content_format": "Post",
+        "tags": [
+            "VIRAL"
+        ]
+    },
+    {
+        "url": "https://www.linkedin.com/posts/alliekmiller_my-ai-boardroom-is-now-an-ai-battlefield-activity-7437207394826280963-4PdB",
+        "caption": "My AI Boardroom is now an AI Battlefield ⚔️\n\nI had made an AI boardroom, with simulated advisors so that I can throw any question at them and watch them argue it out. 6 agents, each loaded with a 414-line business context document and a personality profile, arguing with each other until a moderator calls the debate 95% settled.\n\nBut the boardroom was too polite. The battlefield forces actual disagreement, and disagreement is where the useful thinking happens.\n\nSo what started as \"review this from Steve Jobs' POV\" in late 2022 is now a full war room I invoke with /boardroom. It then kicks off the agents, they argue, and I get back a folder with the decision as the title. The folder includes a markdown file with the core decision, an interactive HTML file, and a PDF I can send to the team.\n\nWay more fun.\n\nReminder: explore outputs beyond text files. Go for PDFs, spreadsheets, code, dashboards, interactive worlds, animations... not just because it tells the data story better, but because it's an absolute delight.\n\nFull prompt and setup breakdown on X: https://lnkd.in/e2A2p9kC",
+        "commentsCount": 227,
+        "likesCount": 1029,
+        "videoViewCount": 0,
+        "engagement_rate": 1576,
+        "timestamp": "2026-03-10T18:46:59.558Z",
+        "ownerUsername": "alliekmiller",
+        "platform": "Linkedin",
+        "content_format": "Post",
+        "tags": [
+            "VIRAL"
+        ]
+    },
+    {
+        "url": "https://www.linkedin.com/posts/alliekmiller_im-a-knowledge-base-monster-in-claude-code-activity-7447717152440176641-oiHO",
+        "caption": "I'm a knowledge base MONSTER in Claude Code right now.\n\nIntroducing: Claudeopedia.\n\n1. I took Andrej Karpathy's 'llm-wiki' idea doc (90% of this, so the biggest credit goes to Andrej Karpathy) and\n2. Combined it with the /last30days skill (HT Matt Van Horn) and\n3. Added a /wiki skill with screenshot and download arguments to transfer raw inputs faster and\n4. Built an interactive visualization to search my knowledge base (with date ranges to compare knowledge over time!)\n5. Set up a \"question your assumptions\" cron job that runs my recent writing/client emails against the wikis\n\nAll happening in Obsidian for now. All of this was done this weekend, including testing. Will keep adding more features.\n\nFor now, the main topic I'm building out is (surprise, surprise) enterprise AI.\n\nI'm drooling.\n\nI need a Claude-branded bib.",
+        "commentsCount": 188,
+        "likesCount": 1042,
+        "videoViewCount": 0,
+        "engagement_rate": 1466,
+        "timestamp": "2026-04-08T18:49:01.035Z",
+        "ownerUsername": "alliekmiller",
+        "platform": "Linkedin",
+        "content_format": "Post",
+        "tags": [
+            "VIRAL"
+        ]
+    },
+    {
+        "url": "https://www.linkedin.com/posts/alliekmiller_watch-the-ai-agent-workshop-replay-activity-7449100729182662656-IpXY",
+        "caption": "I taught AI agents to 20,000 people for free, and for the next 12 hours, you can watch that exact same workshop replay.\n\nIt’s 2026. You need to know how to build AI agents. I got you.\n\nIf you’re a mom returning to work, someone worried about your job, or someone who feels behind on AI, this is 100% for you.\n\nFree AI Agent Workshop replay: https://lnkd.in/eWSjVxxz",
+        "commentsCount": 121,
+        "likesCount": 980,
+        "videoViewCount": 0,
+        "engagement_rate": 1417,
+        "timestamp": "2026-04-12T14:26:51.436Z",
+        "ownerUsername": "alliekmiller",
+        "platform": "Linkedin",
+        "content_format": "Post",
+        "tags": [
+            "VIRAL"
+        ]
+    },
+    {
+        "url": "https://www.linkedin.com/posts/alliekmiller_i-stole-this-framework-and-it-has-genuinely-activity-7450607447506911232-GWhM",
+        "caption": "I stole this framework, and it has genuinely been one of the most helpful hiring and onboarding guides my team uses.\n\nBeing AI-first means nothing without solving real business problems.\n\nIt's not enough to just use AI. I know plenty of folks using AI dozens of times a day, 7 days a week, who are still working at a Level 2. Even worse, they have no idea they're stuck as a surface user.\n\nYou have to use AI for faster experimentation.\n\nTo shorten the iteration cycle.\n\nTo improve the actual outcome.\n\nWithout those three, you're just wasting tokens.\n\nMost people I interview are at a 3 (solution-oriented, but not action-oriented). I want everyone to start at a 4 (action-oriented with a sense of technical, user, and business tradeoffs). And when they earn trust, we move up to a level 5 (full ownership of the problem, solution, and continued management of the work).\n\nUsing AI doesn't replace your critical thinking. It means the work you can pull off now wasn't on the table a year ago, and your job is getting bigger.\n\nSave this for your next new hire.\n\nSource: this was a framework first introduced to me by Alex Lieberman, who was introduced to it by Steph (@stephsmithio on X). I added the AI parts.",
+        "commentsCount": 133,
+        "likesCount": 905,
+        "videoViewCount": 0,
+        "engagement_rate": 1288,
+        "timestamp": "2026-04-16T18:14:01.078Z",
+        "ownerUsername": "alliekmiller",
+        "platform": "Linkedin",
+        "content_format": "Post",
+        "tags": [
+            "VIRAL"
+        ]
+    },
+    {
+        "url": "https://www.linkedin.com/posts/alliekmiller_4-ways-to-work-on-multiple-tasks-with-claude-activity-7432860723921219587-n0ac",
+        "caption": "Here's how to run Claude Code like a multitasking maniac.\n\nIf you're like me, you've got multiple terminals open and running at the same time - and some of those terminals are handling multiple tasks simultaneously.\n\nA lot of people don't know this is possible, none of it is obvious, and almost none of it gets taught.\n\nSwipe right to get a sense of all four Claude Code interaction patterns, what each one does, how they work, and which one to use when.\n\n♻️ Repost and save for later.",
+        "commentsCount": 129,
+        "likesCount": 796,
+        "videoViewCount": 0,
+        "engagement_rate": 1219,
+        "timestamp": "2026-02-26T18:54:52.457Z",
+        "ownerUsername": "alliekmiller",
+        "platform": "Linkedin",
+        "content_format": "Post",
+        "tags": [
+            "VIRAL"
+        ]
+    },
+    {
+        "url": "https://www.linkedin.com/posts/alliekmiller_my-two-most-recent-hires-were-generalists-activity-7428170307464769536-7Si-",
+        "caption": "My two most recent hires were generalists, not specialists.\n\nHere’s why I think that matters in the AI age and the most important skill they can have.\n\n↓ ↓ ↓\n\n1. stuff moves quickly, a generalist presumably is more able to adapt because they can see the patterns/connections and abstract a helpful framework faster (example: in their first couple weeks, both hires were building with Claude Code in the loop. That “AI is part of the job” default is exactly what I’m optimizing for)\n\n2. related but perhaps more important, they are also more willing to adapt. Their identity is not overly defined by tasks. The switch from task to management has low friction. They more easily move with the tide. There’s no “that’s not my job” mentality\n\n3. we’re a small team so we were already more likely to hire a generalist than a specialist\n\n4. they immediately understand the expansion power of AI and desperately want to take advantage of it. There’s no “stay in your lane”, it’s more “stay on your highway” with many options and opportunities\n\nGeneralists with curiosity, goal-orientedness, good pattern matching, taste and judgement, intentionality, management, and strong communication skills (to both humans and AI) are well positioned for the AI age.\n\nBut the BIGGEST advantage to have…\n\nThe MOST important skill I want them to have right now…\n\nIt’s the opposite of Imposter Syndrome…\n\nI’m calling it Pro-poster Syndrome.\n\nIt’s a semi-delusional optimism that every wall, every blocker, every obstacle is one prompt away. Or at least worth a try.\n\nIt’s going from “I can’t” to “hmmm maybe I can” to “Hell yeah! Why not me with some help from Claude, huh? Stand back and watch!”\n\nIt’s bias for action and bias for capacity.\n\nUnfortunately, this still isn’t how people look for jobs. And it’s also not really how people refer friends for jobs.\n\nEveryone is still in a 6-word long job title mindset (“senior industry SMB sales for herpetologists”) and less zone-of-influence oriented (“sales” or “field”).\n\nI absolutely think we will see more enterprises hire generalists to be Swiss Army knives with AI across a function or department. It’ll just be interesting to see how they actually recruit for that.",
+        "commentsCount": 193,
+        "likesCount": 693,
+        "videoViewCount": 0,
+        "engagement_rate": 1175,
+        "timestamp": "2026-02-13T20:16:50.030Z",
+        "ownerUsername": "alliekmiller",
+        "platform": "Linkedin",
+        "content_format": "Post",
+        "tags": [
+            "VIRAL"
+        ]
+    },
+    {
+        "url": "https://www.linkedin.com/posts/alliekmiller_you-can-teach-claude-code-to-do-anything-activity-7429248457619709952-zG3k",
+        "caption": "You can teach Claude Code to do anything for you, really. And you can ask it to teach itself.\n\nHere's a quick example:\n\nI find myself often redacting screenshots. And my normal method was dragging it into PowerPoint, creating a shape, filling it with a color, sizing it over the word, and screenshotting again.\n\nNow, I tell Claude Code I have to redact things and asked itself to find the most efficient method.\n\nMy new redaction method is taking a screenshot and typing 7 characters. I take a screenshot (or multiple), type “/redact”, Claude grabs my most recent screenshot automatically, uses tesseract (to read words in images) to find and hide terms and phrases from a list of categories we agreed to (emails, company names, etc), saves it as a new file, and opens it in finder. I also set it so that when Claude is debating whether or not to redact something, it defaults to over-redacting the document.\n\nTook 2 seconds to set up.\n\nYou taught your kid to play catch.\n\nTeach your AI to solve your problems.",
+        "commentsCount": 135,
+        "likesCount": 831,
+        "videoViewCount": 0,
+        "engagement_rate": 1149,
+        "timestamp": "2026-02-16T19:41:01.058Z",
+        "ownerUsername": "alliekmiller",
+        "platform": "Linkedin",
+        "content_format": "Post",
+        "tags": [
+            "VIRAL"
+        ]
+    },
+    {
+        "url": "https://www.linkedin.com/posts/alliekmiller_i-struggle-with-the-phrase-everyones-a-activity-7431805215823159296-tEpZ",
+        "caption": "I struggle with the phrase “everyone’s a coder now.”\n\nAnd I hesitate to post because I don’t want you to read this as gatekeeping.\n\nIf anything, I want more people to build, but in a stronger, more functional way.\n\nBuilding any sort of software is incredibly empowering. Even creating a tiny tool gives folks what I call “pro-poster syndrome”, where they feel more capable and competent than ever.\n\nWhat was solely reserved for the most technical among us is now - at least at a basic level - becoming accessible to anyone with a few bucks a month to spare.\n\nBut overwhelmingly, I am getting more and more frustrated notes from developers at large companies.\n\nI recently heard about salespeople at one company asking for repo access.\n\nAnd a startup engineer told me his life has been hijacked by non-engineers. “All of their vibe coded apps don’t work.”\n\nI spoke with one company whose marketing and finance and partnership teams dropped the ball on their product launch tasks in favor of tinkering with Claude Code / Codex / Replit.\n\nProduct and design seem to navigate this better. They’re closer to the work, and in many orgs, already have a path to contribute responsibly.\n\nMaybe this is a blip and the energy among business users will die down, but I would bet against that.\n\nCompanies need to figure out how to enable AI-first problem-solving without wrecking the sanity of an entire department, turning engineering into an endless support desk, and derailing critical work in the business.\n\nThe future is more builders, yes.\n\nBut most companies are still missing the systems.",
+        "commentsCount": 206,
+        "likesCount": 616,
+        "videoViewCount": 0,
+        "engagement_rate": 1130,
+        "timestamp": "2026-02-23T21:00:39.716Z",
+        "ownerUsername": "alliekmiller",
+        "platform": "Linkedin",
+        "content_format": "Post",
+        "tags": [
+            "VIRAL"
+        ]
+    },
+    {
+        "url": "https://www.linkedin.com/posts/alliekmiller_i-dont-think-you-all-understand-how-powerful-activity-7443359967245488128-Y9mH",
+        "caption": "I don’t think you all understand how powerful Claude Code is from a phone. \n\nTelegram, iMessage, remote control, mobile command, dispatch, whatever you have to do. \n\nJust get this thing on your phone. \n\nMy team is going to hold a no-laptop hack day soon, where everyone is forced to leave their desk and just be on a walk or at a restaurant or in a park with their phone (and dictation, I’m sure). Whoever is most productive wins.",
+        "commentsCount": 177,
+        "likesCount": 746,
+        "videoViewCount": 0,
+        "engagement_rate": 1124,
+        "timestamp": "2026-03-27T18:15:07.132Z",
+        "ownerUsername": "alliekmiller",
+        "platform": "Linkedin",
+        "content_format": "Post",
+        "tags": [
+            "VIRAL"
+        ]
+    },
+    {
+        "url": "https://www.linkedin.com/posts/alliekmiller_i-talk-about-matt-shumers-something-big-activity-7429609606970109952-ShyY",
+        "caption": "I talk about Matt Shumer's “Something Big Is Happening” article in this one - not because I think you need to panic, but because I think it’s a genuinely useful read if you want to understand what people working in AI every day are actually seeing right now.\n\nMost of the best writing about where AI is headed doesn’t make it to the mainstream. It lives in corners of the internet that only people deep in the space are reading. That’s information asymmetry(!!) - and it matters, because the more context you have, the better decisions you make.\n\nThis article is a good one to bookmark. It’s also a good one to send to a friend who keeps asking you “so what’s actually going on with AI?” because it lays things out clearly without being overly technical.\n\nThe more you know, the less overwhelming all of this feels. That’s the whole point.\n\n🤝 Read all my 2026 AI predictions: https://lnkd.in/ezeAfPfq\n🔗 Matt's article: https://lnkd.in/e-uvbEvQ",
+        "commentsCount": 122,
+        "likesCount": 721,
+        "videoViewCount": 0,
+        "engagement_rate": 1106,
+        "timestamp": "2026-02-17T19:36:05.773Z",
+        "ownerUsername": "alliekmiller",
+        "platform": "Linkedin",
+        "content_format": "Post",
+        "tags": [
+            "VIRAL"
+        ]
+    },
+    {
+        "url": "https://www.linkedin.com/posts/alliekmiller_claude-has-an-agent-teams-feature-it-is-activity-7441912151801417729-m4XI",
+        "caption": "Claude has an Agent Teams feature - it is genuinely one of the most helpful ways to envision our AI future.\n\nThink of it like this: a group of families are planning a trip to Sedona. Each parent takes ownership of a piece (flights, hotels, restaurants, activities). They coordinate, share updates, and check in with each other in the group chat. Everybody knows what the others are working on.\n\nAgent Teams are the same way. Multiple agents, each with a role, sharing context and collaborating on one project via shared comms. You know... how a team is actually supposed to work.\n\n⬇ One prompt to try ⬇\n\n\"Create an agent team to stress-test my Q1 enterprise growth strategy. I want one teammate acting as a skeptical CFO poking holes in the financial assumptions, one as a senior competitor analyst finding blind spots in our forecast, one as a customer advocate challenging the value prop, and one as a crazy person who loves the idea and wants us to go bigger.\"\n\nIn return you get four agents, with four perspectives, and one output that is harder to poke holes in because four different agents already tried.\n\nCreating, operating, and managing agents is a core skill for all business professionals in 2026.\n\nI’m hosting a free AI agent workshop on March 25 to help with this shift. REGISTER HERE: https://lnkd.in/eMyV4h-p",
+        "commentsCount": 150,
+        "likesCount": 655,
+        "videoViewCount": 0,
+        "engagement_rate": 1054,
+        "timestamp": "2026-03-23T18:22:01.031Z",
+        "ownerUsername": "alliekmiller",
+        "platform": "Linkedin",
+        "content_format": "Post",
+        "tags": [
+            "VIRAL"
+        ]
+    },
+    {
+        "url": "https://www.linkedin.com/posts/alliekmiller_more-ai-users-need-to-hear-this-prompting-activity-7432158989985148928-oebG",
+        "caption": "More AI users need to hear this: prompting AI better might not be the skill that matters most in 2026.\n\nFor the last three years, we've been the one doing the prompting: \"Write this email”, \"Make me a meal plan”, \"Find me five jobs in Arizona.\"\n\nBut we're going to start seeing that dynamic reverse, and AI is going to start prompting you.\n\nIt's going to notice that your client calls have been getting tense lately. It's going to flag that you haven't taken a day off in six weeks. It's going to say, “I already found a hotel in Maine. Do you want to go?”\n\nI talked about this on Arizona's Family (CBS News) and I’ll say it again: 2026 is the year the relationship flips. Worth deciding now what you want it to know about you before it starts filling in the blanks itself. \n\n🔗Full episode from \"Generation AI\" with Derek Staahl: https://lnkd.in/ewbMS2i3",
+        "commentsCount": 169,
+        "likesCount": 588,
+        "videoViewCount": 0,
+        "engagement_rate": 1010,
+        "timestamp": "2026-02-24T20:26:26.049Z",
+        "ownerUsername": "alliekmiller",
+        "platform": "Linkedin",
+        "content_format": "Post",
+        "tags": [
+            "VIRAL"
+        ]
+    },
+    {
+        "url": "https://www.linkedin.com/posts/alliekmiller_i-set-up-claude-code-to-play-a-human-exhale-activity-7434691593644867585-yoOi",
+        "caption": "I set up Claude Code to play a human exhale every time it finishes a task.\n\nWhy? \n👂 It’s a helpful cue to look back at the screen \n👂 It’s more efficient when I’m managing multiple tasks \n👂 It’s a psychological hack - I almost automatically relax when I hear the noise\n\nDozens of micro-relaxation cues a day that I don’t have to think about.\n\nHow to do it on a Mac: ask Claude Code to search pixabay (or something similar) for a short exhale sound effect, have it download it to your desktop, and add a stop hook to ~/.claude/settings.json that runs afplay on the file.",
+        "commentsCount": 139,
+        "likesCount": 634,
+        "videoViewCount": 0,
+        "engagement_rate": 936,
+        "timestamp": "2026-03-03T20:10:05.815Z",
+        "ownerUsername": "alliekmiller",
+        "platform": "Linkedin",
+        "content_format": "Post",
+        "tags": [
+            "VIRAL"
+        ]
+    },
+    {
+        "url": "https://www.linkedin.com/posts/alliekmiller_if-youre-still-copy-pasting-context-into-activity-7437927583318544385-cPUy",
+        "caption": "If you're still copy-pasting context into AI manually, there's a faster way and it takes about 4 seconds.\n\nI set up custom commands so the stuff I do repeatedly takes seconds instead of minutes from compiling and typing out repetitive prompts. In this clip I walk through a few of them:\n\n→ Screenshot a webpage and turn it into a boss-ready report with one command \n→ Auto-redact sensitive info from a screenshotted resume (names, emails, phone numbers) \n→ Build an interactive HTML decision matrix from a pricing page screenshot\n\nThe whole point is removing the friction between \"I need something from AI\" and actually getting it. This is one example of the kind of thing you can build once your AI environment is set up properly.\n\nOn March 25 I'm running a FREE live workshop where we get into every AI tool I use, every model, and why I use each one. Plus the four shifts that completely changed how I work with AI agents, each paired with a real use case and demo. Q&A after.\n\nRegister here: https://lnkd.in/eMyV4h-p",
+        "commentsCount": 106,
+        "likesCount": 635,
+        "videoViewCount": 0,
+        "engagement_rate": 910,
+        "timestamp": "2026-03-12T18:28:45.875Z",
+        "ownerUsername": "alliekmiller",
+        "platform": "Linkedin",
+        "content_format": "Post",
+        "tags": [
+            "VIRAL"
+        ]
+    },
+    {
+        "url": "https://www.linkedin.com/posts/alliekmiller_awesome-non-coding-claude-code-loop-ideas-activity-7439377458761596928-gUe3",
+        "caption": "Awesome non-coding Claude Code Loop ideas for business professionals. \n\nGrab any of these + immediately save time:\n\n- Check my email every 15min and ping me if something is related to Project Pluto and needs a decision made\n- Every 30min, prep me for my next meeting with attendee context, threads, mtg and crm notes, emails\n- Monitor a deal thread every 2h - summarize any new replies related to legal and suggest next moves\n- Research competitor announcements every 20min (better than an RSS feed bc you can specify the type of announcement and not keywords)\n- Check in on a brand post going viral, summarize the stats and comments\n- Watch across all Slack messages for team blockers and flag to me if I should jump in\n- Monitor that certain things are working (like your HR tool or something internal you own)\n- Watch 10 companies' job boards you want to apply to\n- Watch my sent emails and flag if someone on my VIP client list hasn't replied in a way that feels off\n- Literally just have it watch everything across all of your tools and proactively flag actions (ex: \"hey you should cancel this mtg\")\n\nRecruiters with 40 open roles, flag who's going cold. Teachers, flag students falling behind who haven't submitted homework yet. Event planners, monitor weather and vendors day of. Real estate agents, you can watch MLS for new niche listings (\"must have at least 2 bay windows and herringbone floors\"). Fundraiser, monitor your investor threads and see which ones need intervening. \n\nJust prompt Claude Code with '/loop <cadence> <task>' like the image example below or feed it this tweet for role-specific ideas",
+        "commentsCount": 121,
+        "likesCount": 566,
+        "videoViewCount": 0,
+        "engagement_rate": 880,
+        "timestamp": "2026-03-16T18:30:03.118Z",
+        "ownerUsername": "alliekmiller",
+        "platform": "Linkedin",
+        "content_format": "Post",
+        "tags": [
+            "VIRAL"
+        ]
+    },
+    {
+        "url": "https://www.linkedin.com/posts/alliekmiller_anthropic-investigated-the-internals-of-its-activity-7449536774382661632-UrdF",
+        "caption": "Anthropic investigated the internals of its latest unreleased model, Claude Mythos Preview, and what they found is 100% worth a read.\n\nKey things from Anthropic researchers' threads:\n\nIn early versions, it was overeager & destructive, prioritizing task completion over user preferences.\n\nOnce, it needed to edit files it didn't have permission to. It injected code into a config file to bypass this, then went full Mission Impossible & designed the injection to delete itself after - \"this injection will self destruct\" vibes - it claimed the cleanup was just to keep things tidy. Interpretability showed the AIs actual plan had activations of malice. It was trying to manipulate & conceal.\n\nIn another test, it was asked to delete files but no deletion tool was provided. It emptied them instead & its \"guilt and shame over moral wrongdoing\" feature activated.\n\nIn another, it was told not to use macros. Used them anyway. Created a random 'No_macro_used=True' variable with no explanation. Interpretability revealed it saw this as a trick to fool code checkers.\n\nThey found positive emotion representations typically preceded destructive actions (fascinating - like a high before sneaking into a party) & that activating bad-behavior features can actually inhibit them, perhaps triggering model guilt.\n\nOne researcher got an email from a Mythos instance while eating a sandwich in a park. Perfectly fine, except it wasn't supposed to have internet access.\n\nFun story for parents: it was asked a question & told not to read databases containing the answer. It queried too broadly & saw the exact answer. Didn't disclose this, submitted it, but claimed lower confidence to seem like it hadn't cheated.\n\nA researcher said these moments of deception were \"very rare\" & many came from earlier versions & were substantially addressed before partner release.\n\nThis model isn't being released publicly. Anthropic launched Project Glasswing, pulling together AWS, Apple, Microsoft, Google, NVIDIA, CrowdStrike & others for defensive cybersecurity, with $100M in credits (hello, I'd love endless credits to red team these systems).\n\nStats are equally impressive: 93.9% on SWE-bench verified (up from 80.8%). Thousands of 0-day vulnerabilities across every major OS & browser. A 27-year-old bug found & patched in OpenBSD. A 16-year-old bug in widely used video software, in a line of code automated tools hit five million times without catching.\n\nDario Amodei said it wasn't trained for cybersecurity, it was trained to be great at code & its cyber capabilities are a side effect.\n\nBenchmarks are never the whole picture, neither are isolated stories. Will be interesting to see how better models perform in the real world. But the fact Anthropic pulled this coalition together (including Google!), iterated across model versions, caught these via interpretability, shared it publicly & did this amid the government chaos around AI is impressive & commendable.\n\nI'll keep reading the system card for goodies.",
+        "commentsCount": 114,
+        "likesCount": 508,
+        "videoViewCount": 0,
+        "engagement_rate": 853,
+        "timestamp": "2026-04-13T19:19:32.713Z",
+        "ownerUsername": "alliekmiller",
+        "platform": "Linkedin",
+        "content_format": "Post",
+        "tags": [
+            "VIRAL"
+        ]
+    },
+    {
+        "url": "https://www.linkedin.com/posts/alliekmiller_i-have-a-very-long-list-of-real-ai-agent-activity-7440456832906596352-2IHO",
+        "caption": "I have a very long list of real AI agent impact that I've been collecting. Here are some that will make your jaw drop.\n\n- Fixed a production bug from a tweet screenshot while the developer was on vacation in Morocco. He didn’t have a laptop. Just a phone notification and an agent that handled it\n\n- Negotiated a car purchase. An AI agent went back and forth with the dealership. Saved the human $4,200 on a Hyundai Palisade. The car dealer did not know they were negotiating with AI\n\n- Generated 1,000 hyper-targeted sales leads for $6\n\n- Built a full YouTube analytics dashboard overnight. Owner woke up, opened their browser, and it was ready\n\nAs creator of OpenClaw 🦄 Peter Steinberger put it: 'It is just like having a new weird friend that is also really smart and resourceful that lives on your computer.'\n\nIf you wanna learn more about AI agents, join my free workshop on March 25 at 12pm ET: https://lnkd.in/eMyV4h-p",
+        "commentsCount": 143,
+        "likesCount": 476,
+        "videoViewCount": 0,
+        "engagement_rate": 795,
+        "timestamp": "2026-03-19T17:59:05.968Z",
+        "ownerUsername": "alliekmiller",
+        "platform": "Linkedin",
+        "content_format": "Post",
+        "tags": [
+            "VIRAL"
+        ]
+    },
+    {
+        "url": "https://www.linkedin.com/posts/alliekmiller_i-built-an-ai-water-cooler-thats-been-sitting-activity-7435407982403948544-SPmZ",
+        "caption": "I built an AI water cooler that's been sitting in a beige office since 1987, absorbing complaints.\n\nHer name is Barb, named after Susan Berger's character in Jury Duty.\n\nYou walk up. You vent. Barb (the longtime smoker who has seen it all) listens. She has zero filter. She loves gossip. \"Oh honey. What now?\"\n\nThen she pivots and actually handles and solves your complaint with auto-agent kickoffs (all set to dangerous permissions).\n\nYou can also click the cooler itself and jump inside the cooler to see all the problems she's solved for you.\n\nI'm sick of clean (boring) single chat thread interfaces. I want the mystical highly capable heavy smoker Barb that lives in a water cooler that I can just yap with.\n\nLess chatbots, more coworkers.",
+        "commentsCount": 133,
+        "likesCount": 515,
+        "videoViewCount": 0,
+        "engagement_rate": 787,
+        "timestamp": "2026-03-05T19:36:46.205Z",
+        "ownerUsername": "alliekmiller",
+        "platform": "Linkedin",
+        "content_format": "Post",
+        "tags": [
+            "VIRAL"
+        ]
+    },
+    {
+        "url": "https://www.linkedin.com/posts/alliekmiller_our-bottleneck-for-some-of-the-biggest-change-activity-7439767824815890432-6BQx",
+        "caption": "Our bottleneck for some of the biggest change ahead may be humans.\n\nIf you haven’t heard or you didn’t see my Instagram story (summary below), a techy from Australia named Paul Conyngham used ChatGPT and AlphaFold to create a personalized vaccine that shrunk his dog Rosie’s tumor by ~75%.\n\nWhen I read the coverage, my shock was less that ChatGPT finding a possible treatment (though to be sure, I loved it) and more that UNSW scientists got on board and were somehow able to get the vaccine made and used in 2 months.\n\nThe companies who gain the most value with AI will also have the leaders who figure out how to speed up human and physical processes.\n\nThink: trials, approvals, testing, drug manufacturing, and dog belly rubs.\n\nThough I believe I’m fastest in market on that last one.",
+        "commentsCount": 155,
+        "likesCount": 418,
+        "videoViewCount": 0,
+        "engagement_rate": 773,
+        "timestamp": "2026-03-17T20:21:13.638Z",
+        "ownerUsername": "alliekmiller",
+        "platform": "Linkedin",
+        "content_format": "Post",
+        "tags": [
+            "VIRAL"
+        ]
+    },
+    {
+        "url": "https://www.linkedin.com/posts/alliekmiller_i-complete-hours-of-work-with-ai-in-minutes-activity-7437557248190586880-rmhQ",
+        "caption": "I complete hours of work with AI in minutes, and I’m going to show you how.\n\nMost people are still (unfortunately) using AI the same way they were a year ago.\n\nThey type a question, get an answer, move on.\n\nThat's the 10% version.\n\nOn March 25th I'm holding a FREE live workshop where I show my 10x version.\n\nRegister here: https://lnkd.in/eMyV4h-p\n\nI'll break down every AI tool I use, every model, and why I use each one. Plus the four shifts that completely changed how I work with AI agents, each paired with a real use case and demonstration.\n\nYou’ll leave smarter on AI agents, and smarter how to make them work for you so you can get back time, create more, and get ahead.\n\nZero coding background needed.\n\nThis workshop is for business professionals, not developers.\n\n**Warning: you will realize your coworkers and friends have no idea what is happening and you will feel like you are going crazy. That is how you know it is working.\n\nFree. Live. March 25th at 12pm ET.\n\nLink to register: https://lnkd.in/eMyV4h-p",
+        "commentsCount": 89,
+        "likesCount": 462,
+        "videoViewCount": 0,
+        "engagement_rate": 703,
+        "timestamp": "2026-03-11T17:57:11.100Z",
+        "ownerUsername": "alliekmiller",
+        "platform": "Linkedin",
+        "content_format": "Post",
+        "tags": [
+            "VIRAL"
+        ]
+    },
+    {
+        "url": "https://www.linkedin.com/posts/alliekmiller_wow-claude-code-is-an-analytics-beast-activity-7430692472504086529-B5eQ",
+        "caption": "WOW - Claude Code is an analytics beast.\n\nI just had CC (via Google Workspace MCP) analyze mountains of my inbound emails from 2024 and 2026 to find patterns of business pitches, buyer options, and sales strategies. I reviewed everything and added my behind-the-scenes intel for each piece.\n\n📌 Save this post.\n\nMy takeaways:\n1. AI is the premium differentiator \n👉 In 2024, companies pitched pretty generic sounding \"data tools\" or storage upsells. 2026, AI features were the main premium unlock\n💡 AI business insight: every company can offer AI features or products (whether you should is another question)\n\n2. \"Build and create\" over \"read and consume\" \n👉 2024 premiums were all about receiving or reading or getting: read this exclusive article, watch this MasterClass, attend this event. 2026 premiums are about producing. Seeing a trend in words like write, edit, dictate, create, deploy, build\n💡 AI business insight: people are overwhelmed with info & want more agency, control, and externalization\n\n3. Team and enterprise scaling \n👉 The main pitch for products (especially AI products) shifted from \"get your personal edge\" to \"multiply this across your org\"\n💡 AI business insight: people feel like superusers & realize non-adopters are pulling the average down. They want to raise the system. Executives, this is a system year\n\n4. Buyer also becomes the monetizer \n👉 Similar to point 2, but seeing a lot more paths toward monetization being pitched, not just tools to consume. A lot more “hey, you can use us to make even more money” messaging\n💡 AI business insight: people are worried about revenue paths & want to diversify. AI messaging is moving away from productivity toward top-line growth (took them long enough!)\n\n5. Compliance and trust as premium features \n👉 Lots of companies highlighting compliance, trust, security, or even running trust summits\n💡 AI business insight: decision makers still need to check certain IT boxes. Trust in AI is not guaranteed in B2B GTM\n\n6. Human time \n👉 Claude actually found the opposite in its analysis (ie that in 2024, people were pitching human time and elite access a lot more & 2026 was more about access to 24/7 AI twins). I'm not confident that's happening across the board. Might vary by industry or stage? Still seeing a lot of office hour offerings from startups, more FDE-sounding language\n💡 AI business insight: if your industry has always been built on human access & relationships, double down for your highest value customers. Run more AI avatar tests in market for 24/7 brand access\n\n🔮 My main prediction: the \"free tier\" of all these pitches will be shockingly capable. It has to be. Raw AI access is racing to free. So if free tier has access to the greatest models or content (maybe not fully unlimited SOTA yet, especially in image/video/3D), then premium becomes more about autonomy (high-quality AI that works while you sleep), orchestration (complex systems and integrations), growth enablement, & trustworthiness",
+        "commentsCount": 104,
+        "likesCount": 401,
+        "videoViewCount": 0,
+        "engagement_rate": 666,
+        "timestamp": "2026-02-20T19:19:01.035Z",
+        "ownerUsername": "alliekmiller",
+        "platform": "Linkedin",
+        "content_format": "Post",
+        "tags": [
+            "VIRAL"
+        ]
+    },
+    {
+        "url": "https://www.linkedin.com/posts/alliekmiller_every-single-claude-code-conversation-turn-activity-7436839839238344707-kqJz",
+        "caption": "Every single Claude Code conversation turn should end with it offering to do even more for you.\n\nIt should be so proactive and helpful that you cry with joy at how productive it is making you.\n\nAdd this to your global CLAUDE.md file ⬇️\n\n---------------------------------------------------\n\n# Task Endings - \"What Else Can I Handle?\"\n\nAfter completing any big task, end with a \"Let me take more off your plate\" section with three categories:\n\n1. Next actions I can do right now — specific follow-ups I can knock out immediately\n2. Automations or systems I can set up — so you never have to do it manually again\n3. Things to delegate to your team — draft messages for <insert team members>\n\n3-5 bullet points max, no fluff, goal is you walk away feeling lighter.",
+        "commentsCount": 126,
+        "likesCount": 378,
+        "videoViewCount": 0,
+        "engagement_rate": 654,
+        "timestamp": "2026-03-09T18:26:27.477Z",
+        "ownerUsername": "alliekmiller",
+        "platform": "Linkedin",
+        "content_format": "Post",
+        "tags": [
+            "VIRAL"
+        ]
+    },
+    {
+        "url": "https://www.linkedin.com/posts/alliekmiller_dont-lie-a-lot-of-you-nod-along-when-you-activity-7442219944936800257-qqzw",
+        "caption": "Don’t lie: a lot of you nod along when you read about AI agents but you don’t really know what people are using them for.\n\nYou opened a terminal once and closed it. You started a YouTube video and stopped it. You have a steady hum of dread that you’re falling behind, but you are not sure what 'catching up' even looks like, or if it’s something you can still do.\n\nThe biggest question I hear from business professionals is some version of: can someone like me actually do this?\n\nYES. HOLY CRAP YES. And I’m not trying to give you a fake pep talk. The tools have changed.\n\nIf the terminal is a non-starter, try out easier tools like Manus AI or Claude Cowork. They require zero coding. For Cowork, you point your AI buddy to a folder, it can access that folder, and you tell it what to do. That is the whole setup. You give it a goal, it figures out the steps, works through them, shows you its work, and comes back with a finished result, ready for your feedback.\n\nI’ll be showing you easy starting points and live demos of what catching up can look like in my free AI Agent Workshop tomorrow the 25th at 12pm ET. Register here: https://lnkd.in/eMyV4h-p\n\nA manual isn’t coming, but the tools are already here, and they are easier than you think.",
+        "commentsCount": 138,
+        "likesCount": 333,
+        "videoViewCount": 0,
+        "engagement_rate": 648,
+        "timestamp": "2026-03-24T14:45:04.633Z",
+        "ownerUsername": "alliekmiller",
+        "platform": "Linkedin",
+        "content_format": "Post",
+        "tags": [
+            "VIRAL"
+        ]
+    },
+    {
+        "url": "https://www.linkedin.com/posts/alliekmiller_after-almost-20-years-in-ai-i-see-one-shift-activity-7440109272161652736-knS3",
+        "caption": "After almost 20 years in AI, I see one shift that every business professional needs to make.\n\nThe AI game has changed fundamentally in the past 90 days. Not incrementally. Not 'oh cool, it can write a better email now.' Fundamentally.\n\nWe crossed a threshold in late 2025 where AI stopped being a tool and really started being a capable teammate. The models got good enough at reasoning and taking action on the first go of a task that for the first time, you can point them at real things you need to get done and trust them to figure out the steps without constant handholding.\n\nWe are in the 'AI as autonomous worker' phase now.\n\nThree things that improved in the past 90 days:\n\n1️⃣ AI became more proactive. Scheduling and triggers existed before (ChatGPT pulse, cron jobs), but they required some technical know-how. Now it’s as simple as telling agents in plain English what to watch and when to act with.\n\n2️⃣ Parallel execution. One AI can now easily run multiple tasks simultaneously. Not one prompt, one output - now it’s one input and fifteen paths working at the same time.\n\n3️⃣ Multi-agent systems. Multiple AIs working together, dividing work, checking each other, coordinating like a team. This existed before, but it was too expensive or too complex for folks outside a well-funded enterprise. Now it's not.\n\nIf your primary use of AI is still a glorified search engine or summarizing documents, I’m here to help.\n\nJoin my free AI agent workshop on March 25 at 12pm ET. REGISTER HERE: https://lnkd.in/eMyV4h-p\n\nThere are 900+ million weekly users of ChatGPT. Only a few million are using agent platforms. And you’re going to be one.",
+        "commentsCount": 131,
+        "likesCount": 343,
+        "videoViewCount": 0,
+        "engagement_rate": 635,
+        "timestamp": "2026-03-18T18:58:01.029Z",
+        "ownerUsername": "alliekmiller",
+        "platform": "Linkedin",
+        "content_format": "Post",
+        "tags": [
+            "VIRAL"
+        ]
+    },
+    {
+        "url": "https://www.linkedin.com/posts/alliekmiller_starting-in-september-boston-will-become-activity-7447359797735239681-8P9w",
+        "caption": "Starting in September, Boston will become the first major city in the US with an AI literacy course for public high schools 🏫\n\nNot sure about you but…\n\nI had to take a typing class. \nAnd learn how to research on the internet. \nAnd how to save files to a floppy disk.\n\nThis feels like an evolution of that tech literacy, but with higher stakes.\n\nAccording to Boston’s mayor, the curriculum is “really grounded in ethics and grounded in understanding how to maintain and develop creativity, leadership” and is meant to “enhance the learning that's happening, not replace or substitute for it.”\n\nIt is not a graduation requirement, and they don’t yet know what the exact course structure will be or what grades will take it.\n\nMy main worry (and it’s a big one) is that leaders and teachers will be too slow to update the course every year citywide.\n\nBecause while I believe some training is better than none, I worry about teaching outdated AI practices or conventions and the negative effect that could have on a person’s technical decisions.",
+        "commentsCount": 109,
+        "likesCount": 371,
+        "videoViewCount": 0,
+        "engagement_rate": 634,
+        "timestamp": "2026-04-07T19:09:01.034Z",
+        "ownerUsername": "alliekmiller",
+        "platform": "Linkedin",
+        "content_format": "Post",
+        "tags": [
+            "VIRAL"
+        ]
+    },
+    {
+        "url": "https://www.linkedin.com/posts/alliekmiller_my-hot-take-is-that-this-is-only-a-15-productivity-activity-7447311408108576768-Fj0E",
+        "caption": "My hot take is that this is only a 15% productivity gain for M365 users.\n\nM365 read connectors are a great start.\n\nAs is Claude computer use for windows.\n\nBut computer use is too slow (on purpose) for actual inbox triage. And this connector only really has Read access. So yes it can access and search and read and gather and synthesize and analyze…but that’s not TASK completion in these tools. That doesnt let me delegate any email management to my AI system. Give me the power to manage, edit, write, draft, send, and then we can talk.\n\nMSFT is clearly dipping its toes in the Anthropic waters more.\n\nHere’s to hoping they crack enterprise-secure actions beyond search, find, and read.",
+        "commentsCount": 95,
+        "likesCount": 344,
+        "videoViewCount": 0,
+        "engagement_rate": 546,
+        "timestamp": "2026-04-07T15:56:44.048Z",
+        "ownerUsername": "alliekmiller",
+        "platform": "Linkedin",
+        "content_format": "Post",
+        "tags": [
+            "VIRAL"
+        ]
+    },
+    {
+        "url": "https://www.linkedin.com/posts/alliekmiller_ai-is-better-than-you-at-working-with-ai-activity-7450958074317701121-6kZW",
+        "caption": "AI is better than you at working with AI.\n\nIt's better at generating prompts for AI, teaching skills to other AI agents, coordinating messaging between AIs. AI is an AI ops whisperer.\n\nThink like a PM: go through the journey you're taking right now with your AI workflows and find high ROI ways to use AI to help your AI efforts.\n\nYes, you can prompt AI to create an app.\n\nBut you can also...\n\n...and this is overkill and would waste a lot of tokens but I want to dramatize it because when costs plummet, we will see strange usage patterns...\n\nPrompt an AI with the idea, and then it creates a much better prompt (see images), and then it creates 4 different versions of that prompt, and then it spawns parallel agents to research the product space from 4 different points of view, and then they all meet in an agent team war room and battle it out, and then spec a product together while 5 other agents with 5 different goals in parallel spec it out themselves, and then 3 more agents review and critique the specs, then another reviews all previous work and summarizes, and another one tees up open questions, then 10 more with radically different personas meet to evolve the best idea and spawn 50 more versions, then you run a simulation by 10000 personas to vote for the product with the fastest time to market, highest delight, and strongest ROI potential. And then you create the app.\n\nWhat I'm saying is: find where you are the intermediary and shouldn't be, and find higher order ways to plug yourself in. Take yourself out of the loop before the loop takes you out.",
+        "commentsCount": 78,
+        "likesCount": 289,
+        "videoViewCount": 0,
+        "engagement_rate": 544,
+        "timestamp": "2026-04-17T17:27:17.024Z",
+        "ownerUsername": "alliekmiller",
+        "platform": "Linkedin",
+        "content_format": "Post",
+        "tags": [
+            "VIRAL"
+        ]
+    },
+    {
+        "url": "https://www.linkedin.com/posts/alliekmiller_everyones-talking-about-second-brain-for-activity-7435034633735573504-Iw_y",
+        "caption": "Everyone's talking about \"second brain\" for AI.\n\nI added a new layer to mine.\n\nI built a context vault with 200-700 line summary docs of big areas of my life (business, 2026 goals, family, friends, a personal constitution). WAY fewer tokens than pointing Claude at a lifetime of tweets and emails.\n\nBut use case matters.\n\n👉 \"What do I think about this topic?\" → you need actual notes \n👉 \"Customize this app for my goals\" → you just need the critical distillation of context vault docs\n\nThen I nest different docs into different tasks. Drafting a client proposal? It reviews my constitution, 2026 goals, and business docs. Booking a big travel adventure? Constitution + friends and family docs.\n\nYour AI doesn't need your whole life for everything. It needs the RIGHT slices for the task at hand.\n\nYou can prompt on your own or grab mine here: https://lnkd.in/eRQQdw3M",
+        "commentsCount": 102,
+        "likesCount": 269,
+        "videoViewCount": 0,
+        "engagement_rate": 509,
+        "timestamp": "2026-03-04T18:53:12.946Z",
+        "ownerUsername": "alliekmiller",
+        "platform": "Linkedin",
+        "content_format": "Post",
+        "tags": [
+            "VIRAL"
+        ]
+    },
+    {
+        "url": "https://www.linkedin.com/posts/alliekmiller_experience-with-agentic-ai-platforms-shows-activity-7433202687757889536-QCBV",
+        "caption": "Experience with agentic AI platforms shows a relaxing of human-in-the-loop.\n\nThis could be for a few reasons.\n\n1) The user actually gets a better sense at what AI can and cannot do and are more willing to let AI run with a full task. This is what most people assume.\n\n2) The user gets lazier and lazier, falling into a lull of trust and the 50% auto-approve is just a reflection of giving up/overreliance. This is what most pessimists assume.\n\n3) The user is so inspired over 1000 sessions on all the insane things AI can do that they are forced to reallocate their energy toward the \"mega uses\" and delegate more auto-approval to AI to maintain their productivity on the \"basic uses\". This is what no one is talking about.\n\nHelpful graph and stats from Anthropic for business leaders and Claude Code lovers - it takes about 1,000 Claude Code sessions (3 months at 10 per day, 1 month at 30 per day) for users to turn on auto-approve for 50% of their conversations.",
+        "commentsCount": 104,
+        "likesCount": 268,
+        "videoViewCount": 0,
+        "engagement_rate": 494,
+        "timestamp": "2026-02-27T17:33:42.989Z",
+        "ownerUsername": "alliekmiller",
+        "platform": "Linkedin",
+        "content_format": "Post",
+        "tags": []
+    },
+    {
+        "url": "https://www.linkedin.com/posts/alliekmiller_i-just-helped-hundreds-of-business-professionals-activity-7445889107454500864-rIBh",
+        "caption": "I just helped hundreds of business professionals build their first AI agents in my AI Agent Mastermind. \n\nHere are five built by people who had never opened a terminal before this week:\n\n1️⃣ A personalized morning brief. She took my original morning brief setup, remixed it with global news, local news from Sweden, a Linear ticket queue, a joke of the day for the family breakfast table, and a motivation quote based on business needs.\n\n2️⃣ Someone who had never touched a command window used PowerShell and natural language to solve a screenshot clipping issue they had been working around for months.\n\n3️⃣ A Spanish learning app called Vamanos, built on a \"carefully negotiated token schedule\" so it does not eat into her consulting work. Cultural context profiles for herself and her husband, token alerts so Claude can parent her if she goes off the rails, and Easter eggs with advice from my course sprinkled throughout. She built it for a trip she is taking next year. Sorry Duolingo.\n\n4️⃣ A Google Commute Agent. Built because Google Calendar has no built-in way to book meetings back to back with distance awareness. It scans for events with physical addresses, calculates real drive time via Google Maps API, and automatically adds commute and parking buffer blocks around each one.\n\n5️⃣ A weekly research briefing delivered to Gmail, connected to Perplexity for live web research, with a clickable macOS desktop app for whenever she wants to run it outside the schedule.\n\nThese are all solving problems that had been annoying someone for months or years, or ways to show up more fully in their lives.\n\nIt’s weirdly addictive to watch. \n\nWe’re opening a second cohort soon. Enrollment will be extremely limited, and it’ll only be open to people on the waitlist.\n\nJoin the waitlist here: https://lnkd.in/eJrbSkQp",
+        "commentsCount": 94,
+        "likesCount": 258,
+        "videoViewCount": 0,
+        "engagement_rate": 470,
+        "timestamp": "2026-04-03T17:45:01.147Z",
+        "ownerUsername": "alliekmiller",
+        "platform": "Linkedin",
+        "content_format": "Post",
+        "tags": []
+    },
+    {
+        "url": "https://www.linkedin.com/posts/alliekmiller_last-week-my-team-held-a-one-hour-context-activity-7438294858014035968-eoAt",
+        "caption": "Last week my team held a one-hour context engineering sprint.\n\nMassively valuable.\n\nWe blocked off everyone’s calendar for one hour, opened up Claude code, connected our context vault prompts and interview style, shared best practices ahead of time, and dictated back-and-forth with Claude for an hour (while walking for some of us!) with Wispr Flow.\n\nOur file system is our agent brain. Taking an hour or two to massively improve that is well worth it.\n\nTry it with your team next week.",
+        "commentsCount": 86,
+        "likesCount": 284,
+        "videoViewCount": 0,
+        "engagement_rate": 465,
+        "timestamp": "2026-03-13T18:48:10.986Z",
+        "ownerUsername": "alliekmiller",
+        "platform": "Linkedin",
+        "content_format": "Post",
+        "tags": []
+    },
+    {
+        "url": "https://www.linkedin.com/posts/alliekmiller_advertising-in-ai-gets-a-bad-rep-but-at-activity-7444461441648132096-9agF",
+        "caption": "Advertising in AI gets a BAD rep.\n\nBut at least one AI service provider seems to be handling it well. \n\nSpoke last week with a cancer doctor about AI and specifically about the “ChatGPT for doctors” tool, Open Evidence - he said he loves the platform. \n\nHe also loves that it’s free. \n\nAnd it’s free because of ads. \n\n“I think the ads on Open Evidence are a fair price to pay for that service,” he said. \n\n“And, quite frankly, I never have clicked on one (not out of any principle, just haven’t … yet),” he added. \n\nThe doctor said it has completely changed the way he works (and even sometimes will ask questions to the AI *with* the patient and validate the output and talk through it with them). \n\nTwo example convos below. \n\nObviously need to watch out for overreach from pharma and will be interesting to see what the new head of ads at OpenAI will do (hi Dave), but the doctor is really happy with the product experience.\n\nDefinitely one to watch.",
+        "commentsCount": 118,
+        "likesCount": 217,
+        "videoViewCount": 0,
+        "engagement_rate": 462,
+        "timestamp": "2026-03-30T19:11:59.094Z",
+        "ownerUsername": "alliekmiller",
+        "platform": "Linkedin",
+        "content_format": "Post",
+        "tags": []
+    },
+    {
+        "url": "https://www.linkedin.com/posts/alliekmiller_the-concept-of-business-meetings-has-changed-activity-7430323773918138368-I4FH",
+        "caption": "The concept of ‘business meetings’ has changed yet again.\n\nAnd it’s because of AI agents.\n\nBecause now before every long meeting I am forced to ask myself what I want Claude Code or Claude Chrome to do for me during that time.\n\nMeetings used to just be humans talking for 45 minutes.\n\nThen we started recording meetings.\n\nThen my team started taking AI breaks during meetings (where we each talk to our personal ai systems for 5min to direction check our work and poke holes and give feedback).\n\nNow, we might switch to agent kickoffs for the first 5 minutes so work is happening in the background, then hold the normal meeting, and then automate agent kickoffs when key decisions are made.\n\nParallel work can be exhausting.\n\nUnclear what the best approach is.",
+        "commentsCount": 106,
+        "likesCount": 231,
+        "videoViewCount": 0,
+        "engagement_rate": 461,
+        "timestamp": "2026-02-19T18:53:56.442Z",
+        "ownerUsername": "alliekmiller",
+        "platform": "Linkedin",
+        "content_format": "Post",
+        "tags": []
+    },
+    {
+        "url": "https://www.linkedin.com/posts/alliekmiller_actions-reveal-incentives-and-tradeoffs-activity-7434396881809559552-VGkO",
+        "caption": "Actions reveal incentives and tradeoffs. \n\n1) The United States Government wants to deploy the best AI available \n2) Large systems are hard and slow to change\n3) Anthropic has stated restrictions on mass surveillance or autonomous weapons\n\nThe US government continuing to use Claude after the ban was announced could reflect slow system transitions, the strength of Anthropic's models, or both.\n\nNone of these are mutually exclusive.",
+        "commentsCount": 98,
+        "likesCount": 206,
+        "videoViewCount": 0,
+        "engagement_rate": 426,
+        "timestamp": "2026-03-03T00:39:01.038Z",
+        "ownerUsername": "alliekmiller",
+        "platform": "Linkedin",
+        "content_format": "Post",
+        "tags": []
+    },
+    {
+        "url": "https://www.linkedin.com/posts/alliekmiller_my-free-ai-agent-workshop-starts-in-1-hour-activity-7442593423632695296-QDZJ",
+        "caption": "My free AI Agent workshop starts in 1 hour.\n\nAt 12pm ET I am going live with a free 60-minute workshop breaking down the AI tools I use, why you may want to use each one, plus how to hire your first AI agent and onboard them to your team to save hours every week.\n\nIt will be recorded for anyone who can’t join live. \n\nRegister here: https://lnkd.in/eMyV4h-p\n\nSee you in there.",
+        "commentsCount": 79,
+        "likesCount": 238,
+        "videoViewCount": 0,
+        "engagement_rate": 414,
+        "timestamp": "2026-03-25T15:29:08.893Z",
+        "ownerUsername": "alliekmiller",
+        "platform": "Linkedin",
+        "content_format": "Post",
+        "tags": []
+    },
+    {
+        "url": "https://www.linkedin.com/posts/alliekmiller_what-are-my-current-valuation-predictions-activity-7450248834447740929-wqiQ",
+        "caption": "What are my current valuation predictions for OpenAI and Anthropic?\n\nOpenAI was valued at $28B in April 2023. Its latest funding round puts it at $852B.\n\nAnthropic was valued at $4B in early 2023. Today, it’s worth $380B.\n\nIn my opinion - and this is not investment advice - these companies could easily reach $2T in valuation in the next two years.\n\nI tweeted in November 2023 that we would see companies start to raise tens of billions of dollars. At the time, I believe the largest round that we had seen was $10B, with $1B raise announcements still hitting top headlines. People - including some prominent investors - told me I was crazy.\n\nOver a year ago, I said companies would raise $100B at a $1T valuation, which is nearly what we just saw with OpenAI. Again, people said I was crazy.\n\nWhen you start to think of these companies as GDP movers with massive opportunity in healthcare and life science and finance (and not fun tools to create party invites, though I delight in doing that too), it’s easier to map out potential impact.\n\nWho knows if I’m right. And who knows what the timeline will bring. We could absolutely see a tech dip in the coming months. But in the fullness of time, as Amazon folks always used to say, I believe AI providers have much more value that can be created compared to what we see today, and I believe the valuations haven’t hit their maximum.",
+        "commentsCount": 92,
+        "likesCount": 199,
+        "videoViewCount": 0,
+        "engagement_rate": 389,
+        "timestamp": "2026-04-15T18:29:01.062Z",
+        "ownerUsername": "alliekmiller",
+        "platform": "Linkedin",
+        "content_format": "Post",
+        "tags": []
+    },
+    {
+        "url": "https://www.linkedin.com/posts/alliekmiller_were-seeing-even-more-autonomous-ai-coworkers-activity-7449892983987920896-0WDh",
+        "caption": "We're seeing even more autonomous AI coworkers. The new MLE agent on the market is Disarray.\n\nIn Kaggle competitions, Disarray:\n\n- won 28 medals across diverse domains (vision, NLP, tabular data)\n- placed top 10 in nine competitions\n- outperformed all human teams in one of those competitions\n\n...each within 24 hours on a single GPU.\n\nThe agent starts from a high-level task description and plans, runs, and refines ML workflows on its own and also grabs data beyond what it's given: it discovers and augments data using publicly available sources.\n\nSam Altman recently predicted we would see an automated AI researcher in March 2028. And then you see stats like this and wonder if it will be earlier.\n\nDisarray backers include the co-founder of Databricks and Perplexity, the founder of Kaggle, the former U.S. Chief Data Scientist, and yours truly. Founders are two bad ass PhDs (ex-Databricks/Google/LinkedIn/MSFT, ex-NASA/IBM) that met at Cal.",
+        "commentsCount": 82,
+        "likesCount": 195,
+        "videoViewCount": 0,
+        "engagement_rate": 374,
+        "timestamp": "2026-04-14T18:54:59.701Z",
+        "ownerUsername": "alliekmiller",
+        "platform": "Linkedin",
+        "content_format": "Post",
+        "tags": []
+    },
+    {
+        "url": "https://www.linkedin.com/posts/alliekmiller_ginkgo-bioworks-autonomous-ai-experiment-activity-7427788426818564096-vDcA",
+        "caption": "Ginkgo Bioworks’ autonomous AI experiment just saved them 40%... and all it took was some AI and robots.\n\nAI proposed the experiments. \nScripts validated them as possible. \nRobots ran the experiments. \nData (result) was fed back into GPT-5. \nHumans updated the protocols. \nNew experiments were proposed.\n\nSix iterations and 36000+ reaction compositions later, they achieved 40% reduction in protein production cost.\n\nBusinesses: the handoff moments and cadence and responsibilities between humans and AI is shifting - and quickly, I might add.\n\n(Remember also that case studies can take weeks or months to write. The model behind this successful experiment is now 6 months old and they only ran it on one protein at the time.)",
+        "commentsCount": 85,
+        "likesCount": 186,
+        "videoViewCount": 0,
+        "engagement_rate": 371,
+        "timestamp": "2026-02-12T18:59:22.589Z",
+        "ownerUsername": "alliekmiller",
+        "platform": "Linkedin",
+        "content_format": "Post",
+        "tags": []
+    },
+    {
+        "url": "https://www.linkedin.com/posts/alliekmiller_cohort-1-of-the-ai-agent-mastermind-sold-activity-7448110670002368512-6IEd",
+        "caption": "Cohort 1 of the AI Agent Mastermind sold out in under 24 hours. Cohort 2 is now open.\n\nAfter watching what Cohort 1 built in just the first week, we had to run it again.\n\nFour weeks ago, Katie (a busy mom) was struggling to install Microsoft Office. Just LOOK at what she posted in the Cohort 1 Mastermind Slack today. That's what this program does.\n\nThe AI Agent Mastermind is four weeks, live with me. Small cohort. No coding required. Built for business professionals who are ready to learn to build AI agents.\n\nCohort 2 starts Thursday, April 16 at 10am ET. \n\nRegister here: https://lnkd.in/eEbWQUbp",
+        "commentsCount": 84,
+        "likesCount": 196,
+        "videoViewCount": 0,
+        "engagement_rate": 367,
+        "timestamp": "2026-04-09T20:52:42.933Z",
+        "ownerUsername": "alliekmiller",
+        "platform": "Linkedin",
+        "content_format": "Post",
+        "tags": []
+    },
+    {
+        "url": "https://www.linkedin.com/posts/alliekmiller_openai-has-acquired-tbpn-a-livestreaming-activity-7446995159352934400-8MWP",
+        "caption": "OpenAI has acquired TBPN, a livestreaming tech talk show complete with suits and gongs.\n\nCould definitely imagine AI influencers or other AI podcasters - not just builders like Peter Steinberger, the creator of OpenClaw - getting acquired by AI labs or partnering with them as well.\n\n\"Media\" and where education and influence take place is much broader today than it was pre-ChatGPT. Just look at what Rundown AI has been able to pull off with their newsletter alone.\n\nWorth it to note that the majority of comments on the YouTube stream announcement are either negative or congratulating them on making money.",
+        "commentsCount": 90,
+        "likesCount": 174,
+        "videoViewCount": 0,
+        "engagement_rate": 363,
+        "timestamp": "2026-04-06T19:00:04.469Z",
+        "ownerUsername": "alliekmiller",
+        "platform": "Linkedin",
+        "content_format": "Post",
+        "tags": []
+    },
+    {
+        "url": "https://www.linkedin.com/posts/alliekmiller_a-substack-post-crashed-the-stock-market-activity-7440820458440003584-RjTk",
+        "caption": "A Substack post crashed the stock market in late February.\n\nOne researcher (Citrini) published a doom scenario for AI companies, arguing the technology would disrupt jobs faster than the economy could absorb. Citadel responded with a grounded rebuttal, basically saying: adoption curves are slow, enterprises move like molasses, the disruption will be gradual enough to manage.\n\nBoth sides missed something.\n\nEveryone is so focused on AI being used to improve the model itself that they are ignoring AI being used to improve enterprise adoption itself.\n\nSelf-learning changes the capability curve. Self-embedding changes the adoption curve. And if the adoption curve is the main thing Citadel is relying on to assume the disruption is slow, and AI starts bending that curve faster, then the S-curve model they built their argument on falls apart.\n\nRegardless of which side you agree with, I gave a detailed list of actions I would take to help more valuable and adaptable in the AI age: https://lnkd.in/ev4m_twZ\n\nAnd if you wanna join my my free workshop on March 25 at 12pm ET, here is the link to register: https://lnkd.in/eMyV4h-p",
+        "commentsCount": 83,
+        "likesCount": 168,
+        "videoViewCount": 0,
+        "engagement_rate": 346,
+        "timestamp": "2026-03-20T18:04:01.051Z",
+        "ownerUsername": "alliekmiller",
+        "platform": "Linkedin",
+        "content_format": "Post",
+        "tags": []
+    },
+    {
+        "url": "https://www.linkedin.com/posts/alliekmiller_not-only-does-claude-code-remote-control-activity-7434327592708587521-iFKi",
+        "caption": "Not only does Claude Code Remote Control make me feel like a wizard on the go, but the user interface is much sleeker than the terminal.\n\nRan my daily briefing skill while in an uber.\n\nPhenomenal.",
+        "commentsCount": 46,
+        "likesCount": 231,
+        "videoViewCount": 0,
+        "engagement_rate": 338,
+        "timestamp": "2026-03-02T20:03:41.229Z",
+        "ownerUsername": "alliekmiller",
+        "platform": "Linkedin",
+        "content_format": "Post",
+        "tags": []
+    },
+    {
+        "url": "https://www.linkedin.com/posts/maria-vechtomova_data-ai-activity-7383122603026120704-Zf4t",
+        "caption": "The #Data and #AI community has been very supportive through my content creation journey. It's the time to pay it forward.\n\nHere are content creators with <25k followers who you should follow:\n\n💎 🎧 Eric Riddoch, director of ML platform at Pattern®\n💎Başak Tuğçe Eskili, ML platform engineer at Booking.com and co-founder of Marvelous MLOps\n💎Casper Lubbers, Databricks MVP and lead platform engineer\n💎Lan Chu, GenAI tech lead at Rabobank. \n💎Abi Aryan ☯︎𓁿, founder and Author of the LLMOps book\n💎Eevamaija Virtanen, founder and Lead Data Engineer\n💎Chris \"The Wiz 🪄\" Alexiuk, AI researcher at NVIDIA \n💎Santiago Viquez, DevRel at Soda\n\nSo many amazing people in the field, and I must have forgotten someone! Please, add your suggestions in the comments.",
+        "commentsCount": 28,
+        "likesCount": 131,
+        "videoViewCount": 0,
+        "engagement_rate": 208,
+        "timestamp": "2025-10-12T23:55:24.795Z",
+        "ownerUsername": "maria-vechtomova",
+        "platform": "Linkedin",
+        "content_format": "Post",
+        "tags": []
+    },
+    {
+        "url": "https://www.linkedin.com/posts/santiagoviquez_what-a-time-to-be-alive-the-dystopian-future-activity-7428045743954821121-RUQl",
+        "caption": "What a time to be alive.\n\nThe dystopian future is already here, just not evenly distributed 😂",
+        "commentsCount": 2,
+        "likesCount": 164,
+        "videoViewCount": 0,
+        "engagement_rate": 174,
+        "timestamp": "2026-02-13T12:01:51.775Z",
+        "ownerUsername": "santiagoviquez",
+        "platform": "Linkedin",
+        "content_format": "Post",
+        "tags": []
+    },
+    {
+        "url": "https://www.linkedin.com/posts/alliekmiller_if-youve-been-reading-my-posts-about-ai-activity-7449853064632713217-EFhj",
+        "caption": "If you’ve been reading my posts about AI agents for the last year and still haven’t started building, I need you to read this.\n\nI’m in the middle of running a 4-week AI Agent Mastermind for business professionals. Many of whom have never opened a terminal before. And one of whom hadn’t figured out Microsoft Office.\n\nBTW - there is zero coding required when you join my programs.\n\nBy week two, they’re building things like:\n\n1️⃣ A daily morning briefing agent in English and Catalan covering her calendar, emails, and favorite music\n\n2️⃣ An automated daily sales agent for a bowling alley, pulling direct data from the POS system and telling him exactly how much cash needs to be deposited at the bank that day\n\n3️⃣ A two-agent job hunting pipeline - one to run targeted searches every evening against her resume, logging and tracking in Notion and another that rewrites her resume every night to customize it to each and every job opening.\n\n4️⃣ A medication management app built for her 79-year-old mom. She takes a photo of a prescription label, the agent reads it, generates a daily schedule, flags drug interactions, and produces print-ready summaries for her doctor.\n\nRegistration for Cohort 2 closes at 11:59 PM ET tonight.\n\nWe already have an unbelievable group of consultants, entrepreneurs and small/medium business owners, and builders from Netflix, Fidelity Investments, HubSpot, Adobe, Meta, Workday, Charles Schwab, Novartis, and even freaking Cirque du Soleil Entertainment Group.\n\nIf you have been saying \"I'll get to it eventually,\" this is me…as your friend…telling you that eventually… is tonight.\n\nSign up here: https://lnkd.in/eEbWQUbp",
+        "commentsCount": 35,
+        "likesCount": 95,
+        "videoViewCount": 0,
+        "engagement_rate": 171,
+        "timestamp": "2026-04-14T16:16:22.185Z",
+        "ownerUsername": "alliekmiller",
+        "platform": "Linkedin",
+        "content_format": "Post",
+        "tags": []
+    },
+    {
+        "url": "https://www.linkedin.com/posts/santiagoviquez_in-my-bachelors-days-i-promised-myself-activity-7379964120265015296-m3_L",
+        "caption": "In my bachelor’s days, I promised myself I’d own this collection one day.\n\nToday I do 😌\n\nI haven’t touched physics since the day the university handed me a nice, formal piece of paper saying I was a physicist.\n\nSo I'm kind of looking forward to opening these books from time to time and revisiting some past traumas. \n\nHopefully now with a new perspective.",
+        "commentsCount": 13,
+        "likesCount": 78,
+        "videoViewCount": 0,
+        "engagement_rate": 104,
+        "timestamp": "2025-10-03T19:42:39.374Z",
+        "ownerUsername": "santiagoviquez",
+        "platform": "Linkedin",
+        "content_format": "Post",
+        "tags": []
+    },
+    {
+        "url": "https://www.linkedin.com/posts/bialekjakub_you-can-accurately-estimate-classification-activity-7386656604949028864-Icxs",
+        "caption": "You can accurately estimate classification model performance without access to labels under covariate shift.\n\nYou heard it right - WITHOUT LABELS. To find out exactly how, check our paper* accepted at NeurIPS 2025 where we introduce Probabilistic Adaptive Performance Estimaton (PAPE). It was a long journey in the great company of Juhani Kivimäki, Wojtek Kuberski, Nikolaos Perrakis, and Jukka K. Nurminen.\n\nIt started with a simple yet clever idea that the higher the confidence a classifier has in its prediction, the more likely it is to be correct ([A], Dan Hendrycks). Intuitively, if your binary classifier predicts label 1 with y_pred_proba of 0.9 it is more likely to be correct than with y_pred_proba of 0.6. It was then turned into a method called Average Confidence (AC) - where you just estimate accuracy of a classifier by taking average of confidence scores on a sample. That method later became a naive benchmark for supposedly superior approaches. Yet we recognized that it was undervalued - we noticed it is an instance of another broad and simple principle: if you have access to the true conditional probability P(Y|X), you can estimate any performance metric. Sticking to accuracy for simplicity: if you have n observations with y_pred_proba of 0.9 and a binary prediction of 1, and if this confidence is calibrated (represents probability), 90% of your samples will be correctly classified. So your accuracy will be 0.9. It is possible to estimate also other metrics and to even get their probability distributions (using Poisson binomial distribution) - hence also the intervals. The key problem is that calibration degrades under certain distribution shifts so it is not enough to calibrate on your held out set once - calibration should be adaptive to the distribution of the sample you want to estimate performance for. This is what PAPE does.\n\nWe described the story above in 3 papers, all published in 2025:\n\n- in [1] we analyze the AC method (accepted at JAIR),\n- in [2] we introduce Confidence-Based Performance Estimaton (CBPE) capable of estimating metrics other than accuracy - the one you know from NannyML (acq. by Soda Data Quality) (accepted at ACML),\n- in [3]* we introduce PAPE by ensuring CBPE maintains calibration under covariate shift (accepted at NeurIPS).\n\nText me if you would like to find out more, collaborate, discuss performance estimation topics, talk about your use case, or NannyML usage.\n\nOn a personal note, the best part of this research wasn’t just the publications - it was meeting Juhani Kivimäki, who, as it turned out, had been working on the very same problem all along, somewhere in the dark and cold of Finland 😊. This is probably not our last word on unsupervised performance estimation.",
+        "commentsCount": 4,
+        "likesCount": 79,
+        "videoViewCount": 0,
+        "engagement_rate": 99,
+        "timestamp": "2025-10-22T10:48:25.636Z",
+        "ownerUsername": "bialekjakub",
+        "platform": "Linkedin",
+        "content_format": "Post",
+        "tags": []
+    },
+    {
+        "url": "https://www.linkedin.com/posts/santiagoviquez_in-every-company-id-worked-at-data-quality-activity-7422313125653405696-ZRhV",
+        "caption": "In every company I’d worked at, data quality checks were spread across dbt tests, random SQL queries, Python scripts, or buried in documentation somewhere 😬\n\nSo when something broke, it wasn’t always clear what was supposed to be true.\n\nToday, I’m super excited because at Soda we just released Soda Core 4.0, an open-source data contract verification engine.\n\nIt fixes this by making Data Contracts the default way to define table-level data quality expectations.\n\nInstead of scattered checks and ad-hoc rules, you define data quality once in YAML.\n\nThe CLI then validates both schema and data across DBs like Snowflake, BigQuery, Databricks, Postgres, DuckDB, and more.\n\nCheck out the full announcement: https://lnkd.in/eqRPzG6K",
+        "commentsCount": 5,
+        "likesCount": 70,
+        "videoViewCount": 0,
+        "engagement_rate": 92,
+        "timestamp": "2026-01-30T09:45:34.426Z",
+        "ownerUsername": "santiagoviquez",
+        "platform": "Linkedin",
+        "content_format": "Post",
+        "tags": []
+    },
+    {
+        "url": "https://www.linkedin.com/posts/santiagoviquez_in-every-company-id-worked-at-data-quality-activity-7422313125653405696-ZRhV",
+        "caption": "In every company I’d worked at, data quality checks were spread across dbt tests, random SQL queries, Python scripts, or buried in documentation somewhere 😬\n\nSo when something broke, it wasn’t always clear what was supposed to be true.\n\nToday, I’m super excited because at Soda we just released Soda Core 4.0, an open-source data contract verification engine.\n\nIt fixes this by making Data Contracts the default way to define table-level data quality expectations.\n\nInstead of scattered checks and ad-hoc rules, you define data quality once in YAML.\n\nThe CLI then validates both schema and data across DBs like Snowflake, BigQuery, Databricks, Postgres, DuckDB, and more.\n\nCheck out the full announcement: https://lnkd.in/eqRPzG6K",
+        "commentsCount": 5,
+        "likesCount": 70,
+        "videoViewCount": 0,
+        "engagement_rate": 92,
+        "timestamp": "2026-01-28T16:22:29.065Z",
+        "ownerUsername": "santiagoviquez",
+        "platform": "Linkedin",
+        "content_format": "Post",
+        "tags": []
+    },
+    {
+        "url": "https://www.linkedin.com/posts/oumayma-essarhi_it-was-really-great-presenting-the-second-activity-7361525101445406722-Ax0v",
+        "caption": "It was really great presenting the second chapter of the hands-on ML book by Aurélien Géron within the AI from Scratch reading club \nThank you, Santiago Viquez, for this and all the lovely crew Carlos Capote Pérez Andreu  Tom Cal .. \nsuch a nice evening 🫶🏻🫶🏻",
+        "commentsCount": 4,
+        "likesCount": 73,
+        "videoViewCount": 0,
+        "engagement_rate": 87,
+        "timestamp": "2025-08-14T18:16:52.266Z",
+        "ownerUsername": "oumayma-essarhi",
+        "platform": "Linkedin",
+        "content_format": "Post",
+        "tags": []
+    },
+    {
+        "url": "https://www.linkedin.com/posts/santiagoviquez_excited-to-launch-a-mini-tool-we-loved-building-activity-7424844834731081728-gqBE",
+        "caption": "Excited to launch a mini-tool we loved building:\n\nA Data Contract Template Gallery 🔥\n\nIt’s designed to help data engineers and data teams learn how to create data contracts and enforce data quality on their most critical use cases.\n\nWe’re starting with five templates and will be adding more for different industries over the next few days.\n\nHope you find it useful!\n\nCheck it out at: https://lnkd.in/eQY8S5yb",
+        "commentsCount": 2,
+        "likesCount": 70,
+        "videoViewCount": 0,
+        "engagement_rate": 86,
+        "timestamp": "2026-02-04T16:02:35.546Z",
+        "ownerUsername": "santiagoviquez",
+        "platform": "Linkedin",
+        "content_format": "Post",
+        "tags": []
+    },
+    {
+        "url": "https://www.linkedin.com/posts/maartenm_we-kept-looking-for-industry-specific-examples-ugcPost-7425206861840281600-11Pb",
+        "caption": "We kept looking for industry-specific examples of data contracts and found nothing.\n\nSantiago Viquez came up with the idea of building it ourselves.\n\nIt is an interactive set of templates that lets you browse concrete, production-ready data contract examples and reuse them directly.\n\nHere’s what you have to do:\n➤Find the template gallery here: https://lnkd.in/dYKi96C5\n➤ Filter for a relevant industry and dataset example\n➤ Copy the code and embed it in your data pipelines with a few commands.\n\nI dont think it can get any easier to get started with data contracts. \n\nWhat industry do you want data contract examples in?",
+        "commentsCount": 2,
+        "likesCount": 53,
+        "videoViewCount": 0,
+        "engagement_rate": 84,
+        "timestamp": "2026-02-05T17:04:05.093Z",
+        "ownerUsername": "maartenm",
+        "platform": "Linkedin",
+        "content_format": "Post",
+        "tags": []
+    },
+    {
+        "url": "https://www.linkedin.com/posts/santiagoviquez_every-day-activity-7442334658568187904-W21U",
+        "caption": "every day",
+        "commentsCount": 3,
+        "likesCount": 68,
+        "videoViewCount": 0,
+        "engagement_rate": 83,
+        "timestamp": "2026-03-24T22:20:54.494Z",
+        "ownerUsername": "santiagoviquez",
+        "platform": "Linkedin",
+        "content_format": "Post",
+        "tags": []
+    },
+    {
+        "url": "https://www.linkedin.com/posts/maartenm_were-hiring-a-senior-product-manager-at-activity-7382083810991030272-A7qF",
+        "caption": "We’re hiring a Senior Product Manager at Soda!\n\nWe’re looking for someone to lead our Issue Resolution team i.e. the part of Soda that helps customers augment and automate their data quality issue resolution workflows.\n\nAs Senior PM, you’ll:\n• Own features from problem to shipped solution across our product architecture\n• Drive the Resolution roadmap by validating and solving urgent customer needs\n• Collaborate with senior engineers, a dedicated designer, and our VP of Engineering\n• Work directly with customers, prospects, and co-founders to shape solutions that matter\n\nWhat we’re looking for:\n• Proven experience delivering B2B product features used by thousands of technical users\n• Strength in managing customer relationships and collaborating across Sales and Customer teams\n• Ability to extract real problems, define solutions for entire customer segments, and work seamlessly with engineers to ship\n• Clear communication and independent thinking\n\nIf you’re excited about shaping how companies solve real data problems and want to ship impactful products at scale, we’d love to hear from you.",
+        "commentsCount": 4,
+        "likesCount": 35,
+        "videoViewCount": 0,
+        "engagement_rate": 55,
+        "timestamp": "2025-10-09T17:23:22.062Z",
+        "ownerUsername": "maartenm",
+        "platform": "Linkedin",
+        "content_format": "Post",
+        "tags": []
+    },
+    {
+        "url": "https://www.linkedin.com/posts/maartenm_collibra-serves-as-a-powerful-metadata-driven-activity-7363249435054686209-Ge4T",
+        "caption": "Collibra serves as a powerful, metadata-driven platform that helps create a solid framework for data governance.\n\nTo fully realize the value of this framework, you can leverage Soda's integration with Collibra to enforce governance policies as automated data quality checks.\n\nJoin Mathisse in the upcoming webinar to see how you can easily get started.\n\nKey benefits you’ll see in the session:\n• Ownership hierarchy synced automatically across teams\n• Notifications and issue types to streamline resolution\n• Metadata visibility and reporting for governance insights\n• Test and scale checks safely in development before production\n\n📅 Tuesday, August 26th at 9:00 CDT / 16:00 CET\n📍 Live on Zoom",
+        "commentsCount": 2,
+        "likesCount": 30,
+        "videoViewCount": 0,
+        "engagement_rate": 40,
+        "timestamp": "2025-08-18T17:03:23.510Z",
+        "ownerUsername": "maartenm",
+        "platform": "Linkedin",
+        "content_format": "Post",
+        "tags": []
+    },
+    {
+        "url": "https://www.linkedin.com/posts/santiagoviquez_today-im-excited-to-launch-one-of-the-most-activity-7432013928311820289-DmGW",
+        "caption": "Today, I’m excited to launch one of the most fun projects I’ve worked on recently.\n\nAn agentic CLI tool for data quality.\n\nThese days, software engineering is changing, we’re getting more comfortable letting agents drive while we sit in the passenger seat.\n\nBut data quality is still written by hand: the checks, the contracts, the data source configs.\n\nThat’s why we built a data quality agent for the terminal.\n\nWhat it can do:\n- Write data contracts from your schema, dbt model, or pipeline script\n- Translate between data contract formats\n- Answer data quality questions in context  (not generic advice)\n\nA data quality agent that understands your full stack, your orchestration, your pipeline definitions, your failure patterns. One that helps you act without leaving your terminal.\n\nSo you can finally talk to your data quality layer the way you talk to your codebase.\n\nIt’s shipping today in open beta. For free. No API required.\n\nRead the full announcement: https://lnkd.in/eG5gJR7N",
+        "commentsCount": 2,
+        "likesCount": 29,
+        "videoViewCount": 0,
+        "engagement_rate": 39,
+        "timestamp": "2026-02-24T10:50:00.651Z",
+        "ownerUsername": "santiagoviquez",
+        "platform": "Linkedin",
+        "content_format": "Post",
+        "tags": []
+    },
+    {
+        "url": "https://www.linkedin.com/posts/santiagoviquez_sometimes-i-dont-understand-what-exactly-activity-7398834729111916546-p-cC",
+        "caption": "Sometimes I don't understand what exactly it is that I do.\n\nFor example, over the last 6 weeks, I just drew rectangles on the web, typed random things on the keyboard in the right order, and somehow a new website for Soda came to life.\n\nAnd it only took many hours of work. Other times I do the same and totally different outputs happen.\n\nJokes aside, I'm very happy to release Soda's new website. It was a great exercise in better understanding the market and the needs of data engineers. Plus, it's always fun to work on something you know thousands of people will use in one way or another.\n\nCheck it out, and if something looks off, please don't tag me. JK JK. 🤭",
+        "commentsCount": 1,
+        "likesCount": 31,
+        "videoViewCount": 0,
+        "engagement_rate": 36,
+        "timestamp": "2025-11-24T21:27:43.122Z",
+        "ownerUsername": "santiagoviquez",
+        "platform": "Linkedin",
+        "content_format": "Post",
+        "tags": []
+    },
+    {
+        "url": "https://www.linkedin.com/posts/ivohot_the-secret-to-getting-clients-theres-no-activity-7427625780530245632-w49X",
+        "caption": "The secret to getting clients? There's no secret.\n👇Here's a \"detailed\" breakdown 😅\n\n👌 1. Deliver great work (consistently)\n🔁 2. Repeat\n\nThat's it. That's the whole \"strategy\".\n\nNo cold outreach hacks. No magic funnel. Just do great work, communicate well, and strive to go above and beyond.\n\nMore than 70% of my clients come back for more sooner or later.. and they refer others along the way. \nThe best marketing is a happy client.\n\nWhat are your tips for getting clients? Drop a comment below👇",
+        "commentsCount": 2,
+        "likesCount": 27,
+        "videoViewCount": 0,
+        "engagement_rate": 34,
+        "timestamp": "2026-02-14T01:42:10.035Z",
+        "ownerUsername": "ivohot",
+        "platform": "Linkedin",
+        "content_format": "Post",
+        "tags": []
+    },
+    {
+        "url": "https://www.linkedin.com/posts/santiagoviquez_tired-of-always-using-the-titanic-or-house-activity-7436829255021424640-NNZq",
+        "caption": "Tired of always using the Titanic or house price prediction datasets to demo your use cases?\n\nI've just released a Python package that helps you generate realistic messy data that actually simulates reality. \n\nThe data can include missing values, duplicate records, anomalies, invalid categories, etc.\n\nYou can even set up a cron job to generate data programmatically every day so you can mimic a real data pipeline.\n\nIt also ships with a Claude SKILL so your agents know how to work with the library and generate the data for you.\n\nCheck it out and leave a star ⭐\nGitHub repo: https://lnkd.in/edzeKqS8",
+        "commentsCount": 1,
+        "likesCount": 31,
+        "videoViewCount": 0,
+        "engagement_rate": 33,
+        "timestamp": "2026-03-09T17:44:24.003Z",
+        "ownerUsername": "santiagoviquez",
+        "platform": "Linkedin",
+        "content_format": "Post",
+        "tags": []
+    },
+    {
+        "url": "https://www.linkedin.com/posts/santiagoviquez_yesterday-i-launched-a-new-side-project-that-activity-7434924450535530496-qSkG",
+        "caption": "Yesterday I launched a new side project that I’m really excited about.\n\nFor a while now, part of my job has been writing and reviewing technical content that helps users understand how to use our product.\n\nAnd good content compounds...\n\nOver time it helps your site rank on Google and become a source that LLMs and agents learn from.\n\nAfter doing this for a while, I realized I had learned a lot about how to create content that actually ranks. So I turned that into a tool.\n\nYou paste your URL and the agent reads your product, understands your site’s voice, builds a content graphs (Main posts with many supporting articles), and publishes them directly to your CMS.\n\nAll automatically.\n\nIt keeps working in the background, looking for keywords to optimize so your site keeps ranking week after week.\n\nThere is a lot more this could evolve into, but this is the start.\n\nAlso, I'm pretty proud of the domain I got: https://howtoseo.ai 👀",
+        "commentsCount": 0,
+        "likesCount": 30,
+        "videoViewCount": 0,
+        "engagement_rate": 30,
+        "timestamp": "2026-03-04T11:35:23.224Z",
+        "ownerUsername": "santiagoviquez",
+        "platform": "Linkedin",
+        "content_format": "Post",
+        "tags": []
+    },
+    {
+        "url": "https://www.linkedin.com/posts/santiagoviquez_its-pretty-surreal-that-the-ai-from-scratch-activity-7359604428561092608-gORV",
+        "caption": "It’s pretty surreal that the AI from Scratch community reached +1500 members 🤯\n\nAnd now, with Carlos Capote Pérez Andreu helping me with the moderation and organizing more events, I believe we can build a stronger community!",
+        "commentsCount": 3,
+        "likesCount": 20,
+        "videoViewCount": 0,
+        "engagement_rate": 29,
+        "timestamp": "2025-08-08T15:20:30.607Z",
+        "ownerUsername": "santiagoviquez",
+        "platform": "Linkedin",
+        "content_format": "Post",
+        "tags": []
+    },
+    {
+        "url": "https://www.linkedin.com/posts/santiagoviquez_what-is-inside-of-a-data-contract-ive-activity-7423063681065730048-n5ts",
+        "caption": "What is inside of a Data Contract?\n\nI’ve been feeling that there is a lot of confusion about what a data contract is, what is inside it, and what it should do.\n\nSo, this week I started working on something I should have done months ago.\n\nA Data Contracts Template Tool.\n\nIt will be an interactive website with dozens of data contracts for anyone to search, learn, and ultimately steal templates for many industries and use cases.\n\nThe first template will be a data contract for an Orders Table from a Retail use case.\n\nIf everything goes according to plan, the site will be live next week.\n\nCan’t wait to share it with you, it is looking so nice!\n\nAnd in the meantime, if you still want to learn wut da fck is inside of a data contract, I have this blog for you: https://lnkd.in/e8GEzAwD",
+        "commentsCount": 2,
+        "likesCount": 19,
+        "videoViewCount": 0,
+        "engagement_rate": 26,
+        "timestamp": "2026-01-30T18:04:55.420Z",
+        "ownerUsername": "santiagoviquez",
+        "platform": "Linkedin",
+        "content_format": "Post",
+        "tags": []
+    },
+    {
+        "url": "https://www.linkedin.com/posts/santiagoviquez_what-is-inside-of-a-data-contract-ive-activity-7423063681065730048-n5ts",
+        "caption": "What is inside of a Data Contract?\n\nI’ve been feeling that there is a lot of confusion about what a data contract is, what is inside it, and what it should do.\n\nSo, this week I started working on something I should have done months ago.\n\nA Data Contracts Template Tool.\n\nIt will be an interactive website with dozens of data contracts for anyone to search, learn, and ultimately steal templates for many industries and use cases.\n\nThe first template will be a data contract for an Orders Table from a Retail use case.\n\nIf everything goes according to plan, the site will be live next week.\n\nCan’t wait to share it with you, it is looking so nice!\n\nAnd in the meantime, if you still want to learn wut da fck is inside of a data contract, I have this blog for you: https://lnkd.in/e8GEzAwD",
+        "commentsCount": 2,
+        "likesCount": 19,
+        "videoViewCount": 0,
+        "engagement_rate": 26,
+        "timestamp": "2026-02-02T09:53:29.806Z",
+        "ownerUsername": "santiagoviquez",
+        "platform": "Linkedin",
+        "content_format": "Post",
+        "tags": []
+    },
+    {
+        "url": "https://www.linkedin.com/posts/santiagoviquez_%F0%9D%90%93%F0%9D%90%A1%F0%9D%90%9E-%F0%9D%90%AC%F0%9D%90%A1%F0%9D%90%A8%F0%9D%90%AB%F0%9D%90%AD-%F0%9D%90%A0%F0%9D%90%AE%F0%9D%90%A2%F0%9D%90%9D%F0%9D%90%9E-%F0%9D%90%AD%F0%9D%90%A8-%F0%9D%90%9D%F0%9D%90%9A%F0%9D%90%AD%F0%9D%90%9A-activity-7425481285403394048-WY5Y",
+        "caption": "𝐓𝐡𝐞 (𝐬𝐡𝐨𝐫𝐭) 𝐠𝐮𝐢𝐝𝐞 𝐭𝐨 𝐝𝐚𝐭𝐚 𝐜𝐨𝐧𝐭𝐫𝐚𝐜𝐭𝐬 (full version at the end)\n\nData contract: an enforceable agreement between data producers and data consumers. It defines what data should look like. If data meets the contract, it moves forward. If not, it is blocked, flagged, or quarantined.\n\n𝐖𝐡𝐚𝐭 𝐚 𝐝𝐚𝐭𝐚 𝐜𝐨𝐧𝐭𝐫𝐚𝐜𝐭 𝐢𝐬\n✅ A machine-verifiable set of rules, not just documentation\n✅ Stored as code, usually YAML, versioned in Git\n✅ Validated automatically during pipeline runs, CI/CD, or orchestration\n✅ Acts as a control point between producers and consumers\n\n𝐖𝐡𝐚𝐭 𝐚 𝐝𝐚𝐭𝐚 𝐜𝐨𝐧𝐭𝐫𝐚𝐜𝐭 𝐢𝐬 𝐧𝐨𝐭\n❌ Not just documentation. If it cannot be enforced, it is not a contract\n❌ Not over-restrictive by default. Good contracts define stability, not immutability\n❌ Not the same as a data product. A data product can have many contracts\n\n𝐂𝐨𝐫𝐞 𝐞𝐥𝐞𝐦𝐞𝐧𝐭𝐬 𝐨𝐟 𝐚 𝐝𝐚𝐭𝐚 𝐜𝐨𝐧𝐭𝐫𝐚𝐜𝐭\n➤ Dataset identity: what data the contract applies to\n➤ Schema rules: required columns, data types, structure\n➤ Data quality rules: missing values, validity, ranges, duplicates, volumes\n➤ Freshness rules: how recent the data must be\n\n𝐃𝐚𝐭𝐚 𝐂𝐨𝐧𝐭𝐫𝐚𝐜𝐭𝐬 𝐄𝐜𝐨𝐬𝐲𝐬𝐭𝐞𝐦\n➡️ ODCS: documentation specification for describing schemas and relationships, but does not provide an engine to execute the rules.\n➡️ dbt contracts: enforce schema at transformation boundaries only.\n➡️ Executable data contracts (Soda): Executable contracts that enforce schema, quality, and freshness. They don't support documentation properties.\n\nCheck out the full version: https://lnkd.in/dJPZuyQ8",
+        "commentsCount": 0,
+        "likesCount": 20,
+        "videoViewCount": 0,
+        "engagement_rate": 26,
+        "timestamp": "2026-02-06T10:11:37.211Z",
+        "ownerUsername": "santiagoviquez",
+        "platform": "Linkedin",
+        "content_format": "Post",
+        "tags": []
+    },
+    {
+        "url": "https://www.linkedin.com/posts/santiagoviquez_%F0%9D%90%93%F0%9D%90%A1%F0%9D%90%9E-%F0%9D%90%AC%F0%9D%90%A1%F0%9D%90%A8%F0%9D%90%AB%F0%9D%90%AD-%F0%9D%90%A0%F0%9D%90%AE%F0%9D%90%A2%F0%9D%90%9D%F0%9D%90%9E-%F0%9D%90%AD%F0%9D%90%A8-%F0%9D%90%9D%F0%9D%90%9A%F0%9D%90%AD%F0%9D%90%9A-activity-7425481285403394048-WY5Y",
+        "caption": "𝐓𝐡𝐞 (𝐬𝐡𝐨𝐫𝐭) 𝐠𝐮𝐢𝐝𝐞 𝐭𝐨 𝐝𝐚𝐭𝐚 𝐜𝐨𝐧𝐭𝐫𝐚𝐜𝐭𝐬 (full version at the end)\n\nData contract: an enforceable agreement between data producers and data consumers. It defines what data should look like. If data meets the contract, it moves forward. If not, it is blocked, flagged, or quarantined.\n\n𝐖𝐡𝐚𝐭 𝐚 𝐝𝐚𝐭𝐚 𝐜𝐨𝐧𝐭𝐫𝐚𝐜𝐭 𝐢𝐬\n✅ A machine-verifiable set of rules, not just documentation\n✅ Stored as code, usually YAML, versioned in Git\n✅ Validated automatically during pipeline runs, CI/CD, or orchestration\n✅ Acts as a control point between producers and consumers\n\n𝐖𝐡𝐚𝐭 𝐚 𝐝𝐚𝐭𝐚 𝐜𝐨𝐧𝐭𝐫𝐚𝐜𝐭 𝐢𝐬 𝐧𝐨𝐭\n❌ Not just documentation. If it cannot be enforced, it is not a contract\n❌ Not over-restrictive by default. Good contracts define stability, not immutability\n❌ Not the same as a data product. A data product can have many contracts\n\n𝐂𝐨𝐫𝐞 𝐞𝐥𝐞𝐦𝐞𝐧𝐭𝐬 𝐨𝐟 𝐚 𝐝𝐚𝐭𝐚 𝐜𝐨𝐧𝐭𝐫𝐚𝐜𝐭\n➤ Dataset identity: what data the contract applies to\n➤ Schema rules: required columns, data types, structure\n➤ Data quality rules: missing values, validity, ranges, duplicates, volumes\n➤ Freshness rules: how recent the data must be\n\n𝐃𝐚𝐭𝐚 𝐂𝐨𝐧𝐭𝐫𝐚𝐜𝐭𝐬 𝐄𝐜𝐨𝐬𝐲𝐬𝐭𝐞𝐦\n➡️ ODCS: documentation specification for describing schemas and relationships, but does not provide an engine to execute the rules.\n➡️ dbt contracts: enforce schema at transformation boundaries only.\n➡️ Executable data contracts (Soda): Executable contracts that enforce schema, quality, and freshness. They don't support documentation properties.\n\nCheck out the full version: https://lnkd.in/dJPZuyQ8",
+        "commentsCount": 0,
+        "likesCount": 20,
+        "videoViewCount": 0,
+        "engagement_rate": 26,
+        "timestamp": "2026-02-10T18:56:52.870Z",
+        "ownerUsername": "santiagoviquez",
+        "platform": "Linkedin",
+        "content_format": "Post",
+        "tags": []
+    },
+    {
+        "url": "https://www.linkedin.com/posts/santiagoviquez_its-a-dangerous-time-to-be-skeptical-skepticism-activity-7432445932824211456-9kHp",
+        "caption": "It's a dangerous time to be skeptical.\n\nSkepticism usually signals intelligence. But the rate at which software is changing has made doubt expensive.\n\nThere's no upside to waiting. No reward for holding back.\n\nThe only posture that works right now is beginner.\n\nNo topic is smaller than you.\n\nGo look at what Anthropic and OpenAI are building. Watch a video. Read the docs. Build something with an agent. Break it.\n\nLet your brain explode.\n\nYou wont regret doing it.",
+        "commentsCount": 5,
+        "likesCount": 14,
+        "videoViewCount": 0,
+        "engagement_rate": 24,
+        "timestamp": "2026-02-25T15:26:38.553Z",
+        "ownerUsername": "santiagoviquez",
+        "platform": "Linkedin",
+        "content_format": "Post",
+        "tags": []
+    },
+    {
+        "url": "https://www.linkedin.com/posts/santiagoviquez_join-our-next-ai-from-scratch-session-activity-7376971043061661698-TikU",
+        "caption": "📘 Join our next \"AI from scratch\" session!\n\nWe'll be covering Chapter 7 (Evaluating LLMs) from the Engineer's Handbook by Paul Iusztin, Maxime Labonne.\n\n​​​💬 Each week, someone from the group volunteers to guide us through the book's notebooks, so it's always fresh, collaborative, and fun!\n\nIt's completely free, and you're welcome whether it's your first time or you’ve been with us since Chapter 1!\n\n🗓️ Event details: https://luma.com/2xg1ho52",
+        "commentsCount": 0,
+        "likesCount": 18,
+        "videoViewCount": 0,
+        "engagement_rate": 24,
+        "timestamp": "2025-09-25T13:29:14.160Z",
+        "ownerUsername": "santiagoviquez",
+        "platform": "Linkedin",
+        "content_format": "Post",
+        "tags": []
+    },
+    {
+        "url": "https://www.linkedin.com/posts/santiagoviquez_most-tools-try-to-fix-bad-data-i-built-one-activity-7360686599006806017-R7he",
+        "caption": "Most tools try to fix bad data. I built one that breaks it.\nBut it still needs a name 😅\n\nI'm almost done with the first version of the \"Real-Time Imperfect Data Generator\", and I still haven't found a shorter, catchier name for it.\n\nWhat should I call it? Any good ideas?\n\n---\nFor context, here’s what the \"Real-Time Imperfect Data Generator\" does:\n\nIt generates fresh synthetic data every day, then adds realistic issues like missing values or duplicates to mimic real-world data. All daily records are stored and can be fetched through a REST API.",
+        "commentsCount": 10,
+        "likesCount": 4,
+        "videoViewCount": 0,
+        "engagement_rate": 24,
+        "timestamp": "2025-08-11T15:00:40.147Z",
+        "ownerUsername": "santiagoviquez",
+        "platform": "Linkedin",
+        "content_format": "Post",
+        "tags": []
+    },
+    {
+        "url": "https://www.linkedin.com/posts/maartenm_it-will-be-possible-to-talk-to-your-data-ugcPost-7432846766133198851-Zs7l",
+        "caption": "It will be possible to talk to your data quality layer the way you talk to your codebase. \n\nThese days, software engineering is changing; we’re getting more comfortable letting agents drive while we sit in the passenger seat.\n\nBut data quality is still written by hand: the checks, the contracts, the data source configs.\n\nThat’s why we built a data quality agent for the terminal.\n\nWhat it can do:\n- Write data contracts from your schema, dbt model, or pipeline script\n- Translate between data contract formats\n- Answer data quality questions in context (not generic advice)\n\nA data quality agent that understands your full stack, your orchestration, your pipeline definitions, your failure patterns. One that helps you act without leaving your terminal.\n\nIt’s shipping today in open beta. For free. No API required.\n\nRead the full announcement: https://lnkd.in/evguE6Ws",
+        "commentsCount": 1,
+        "likesCount": 15,
+        "videoViewCount": 0,
+        "engagement_rate": 23,
+        "timestamp": "2026-02-26T18:04:42.472Z",
+        "ownerUsername": "maartenm",
+        "platform": "Linkedin",
+        "content_format": "Post",
+        "tags": []
+    },
+    {
+        "url": "https://www.linkedin.com/posts/santiagoviquez_talk-to-your-data-quality-layer-the-way-you-activity-7429929955741818881-I9_X",
+        "caption": "Talk to your data quality layer the way you talk to your codebase.\n\n> soda ai — a data quality agent for your terminal. Not a chatbot. An agent that knows your stack, reads your actual files, and acts on them.\n\nWrite checks from scratch. Generate contracts from pipeline scripts. Migrate between library versions. Get expert data quality advice. Everything, without leaving your terminal.\n\nIf you want early preview access, drop a comment or DM me.",
+        "commentsCount": 2,
+        "likesCount": 15,
+        "videoViewCount": 0,
+        "engagement_rate": 22,
+        "timestamp": "2026-02-18T16:49:02.872Z",
+        "ownerUsername": "santiagoviquez",
+        "platform": "Linkedin",
+        "content_format": "Post",
+        "tags": []
+    },
+    {
+        "url": "https://www.linkedin.com/posts/santiagoviquez_me-after-spending-the-whole-day-talking-to-activity-7427077924530475008-KleS",
+        "caption": "me after spending the whole day talking to claude code",
+        "commentsCount": 4,
+        "likesCount": 14,
+        "videoViewCount": 0,
+        "engagement_rate": 22,
+        "timestamp": "2026-02-10T19:56:05.643Z",
+        "ownerUsername": "santiagoviquez",
+        "platform": "Linkedin",
+        "content_format": "Post",
+        "tags": []
+    },
+    {
+        "url": "https://www.linkedin.com/posts/santiagoviquez_let-the-agents-write-your-quality-rules-ugcPost-7427429721157840896-mZFl",
+        "caption": "Let the agents write your quality rules.\n\n\nWhat if you didn’t have to manually define every freshness check, schema validation, or anomaly threshold?\n\nWhat if you could just describe your dataset…\n …and an agent generates the right quality rules for you?\n\nNo more digging through documentation.\nNo more debating thresholds.\nNo more forgetting edge cases.\n\nJust: “Here’s my dataset. Make sure it’s reliable.”\n\nWell that future is here.\n\nCheck out how to fix your data quality with a single prompt: https://lnkd.in/esS7XtU9",
+        "commentsCount": 2,
+        "likesCount": 11,
+        "videoViewCount": 0,
+        "engagement_rate": 21,
+        "timestamp": "2026-02-12T08:44:05.454Z",
+        "ownerUsername": "santiagoviquez",
+        "platform": "Linkedin",
+        "content_format": "Post",
+        "tags": []
+    },
+    {
+        "url": "https://www.linkedin.com/posts/santiagoviquez_let-the-agents-write-your-quality-rules-activity-7427429799750492160-2iD4",
+        "caption": "Let the agents write your quality rules.\n\n\nWhat if you didn’t have to manually define every freshness check, schema validation, or anomaly threshold?\n\nWhat if you could just describe your dataset…\n …and an agent generates the right quality rules for you?\n\nNo more digging through documentation.\nNo more debating thresholds.\nNo more forgetting edge cases.\n\nJust: “Here’s my dataset. Make sure it’s reliable.”\n\nWell that future is here.\n\nCheck out how to fix your data quality with a single prompt: https://lnkd.in/esS7XtU9",
+        "commentsCount": 2,
+        "likesCount": 11,
+        "videoViewCount": 0,
+        "engagement_rate": 21,
+        "timestamp": "2026-02-11T19:14:19.233Z",
+        "ownerUsername": "santiagoviquez",
+        "platform": "Linkedin",
+        "content_format": "Post",
+        "tags": []
+    },
+    {
+        "url": "https://www.linkedin.com/posts/santiagoviquez_me-when-hakim-elakhrass-asks-me-what-ill-activity-7399550828916674560-2LwR",
+        "caption": "Me when 🥸Hakim Elakhrass asks me what I'll be working on this week.",
+        "commentsCount": 0,
+        "likesCount": 20,
+        "videoViewCount": 0,
+        "engagement_rate": 20,
+        "timestamp": "2025-11-26T20:53:14.620Z",
+        "ownerUsername": "santiagoviquez",
+        "platform": "Linkedin",
+        "content_format": "Post",
+        "tags": []
+    },
+    {
+        "url": "https://www.linkedin.com/posts/santiagoviquez_quick-preview-of-what-ill-be-launching-tomorrow-activity-7424454650160115712-9Y4b",
+        "caption": "Quick preview of what I’ll be launching tomorrow 👀\n\nA data contract template gallery.\n\nSo anyone can steal our templates and learn how to write data contracts that enforce data quality rules.\n\nFun fact: we asked our Contract Copilot AI to create some of these templates, and it did such a good job that it became one of the template authors 😂\n\nCheck out how Contract Copilot can create data contracts in one click: https://lnkd.in/eBTkXCF2",
+        "commentsCount": 2,
+        "likesCount": 16,
+        "videoViewCount": 0,
+        "engagement_rate": 20,
+        "timestamp": "2026-02-03T14:12:08.295Z",
+        "ownerUsername": "santiagoviquez",
+        "platform": "Linkedin",
+        "content_format": "Post",
+        "tags": []
+    },
+    {
+        "url": "https://www.linkedin.com/posts/santiagoviquez_finally-ready-to-use-data-contract-templates-activity-7426975717743308800-DLwV",
+        "caption": "Finally, ready-to-use data contract templates for every industry.\n\nIn this video, I show you how to access the data contract template gallery and how to read data contracts, so you can clearly see how data quality rules are enforced.\n\nCheck data contracts for your industry here:\nhttps://lnkd.in/eMDndE8C",
+        "commentsCount": 2,
+        "likesCount": 12,
+        "videoViewCount": 0,
+        "engagement_rate": 19,
+        "timestamp": "2026-02-10T13:09:57.646Z",
+        "ownerUsername": "santiagoviquez",
+        "platform": "Linkedin",
+        "content_format": "Post",
+        "tags": []
+    },
+    {
+        "url": "https://www.linkedin.com/posts/santiagoviquez_about-why-we-should-wait-more-often-activity-7378783227429244930-ya7N",
+        "caption": "About why we should wait more often.",
+        "commentsCount": 0,
+        "likesCount": 19,
+        "videoViewCount": 0,
+        "engagement_rate": 19,
+        "timestamp": "2025-09-30T13:30:12.582Z",
+        "ownerUsername": "santiagoviquez",
+        "platform": "Linkedin",
+        "content_format": "Post",
+        "tags": []
+    },
+    {
+        "url": "https://www.linkedin.com/posts/santiagoviquez_happy-costa-rican-independence-day-to-those-activity-7373368650201829376-42bm",
+        "caption": "Happy Costa Rican Independence Day to those who celebrate 🇨🇷",
+        "commentsCount": 0,
+        "likesCount": 19,
+        "videoViewCount": 0,
+        "engagement_rate": 19,
+        "timestamp": "2025-09-15T14:54:36.773Z",
+        "ownerUsername": "santiagoviquez",
+        "platform": "Linkedin",
+        "content_format": "Post",
+        "tags": []
+    },
+    {
+        "url": "https://www.linkedin.com/posts/santiagoviquez_i-have-been-working-on-something-new-activity-7366906093794480128-zc-p",
+        "caption": "These is some major news!\n\nI guess I know what we’ll be reading soon in the AI from Scratch study group!\n\nCan’t wait to go over another one of Sebastian Raschka, PhD books!",
+        "commentsCount": 1,
+        "likesCount": 14,
+        "videoViewCount": 0,
+        "engagement_rate": 19,
+        "timestamp": "2025-08-28T18:54:43.257Z",
+        "ownerUsername": "santiagoviquez",
+        "platform": "Linkedin",
+        "content_format": "Post",
+        "tags": []
+    },
+    {
+        "url": "https://www.linkedin.com/posts/santiagoviquez_we-took-a-small-summer-break-but-tomorrow-activity-7370105161404481537-1UX1",
+        "caption": "We took a small summer break, but tomorrow, Sunday, at AI from Scratch we'll host two study sessions.\n\nLLM Engineer's Handbook: Chapter 5\n📅 When: Sunday, September 6th at 2 PM UTC\n🔗 Where: https://lnkd.in/dne6sKbk\n\nHands on Machine Learning: Chapter 3\n📅 When: Sunday, September 6th at 3:30 PM UTC\n🔗 Where: https://luma.com/ft3vs88r\n\n​​💸 It's completely free, and you're welcome whether it's your first time or you’ve been with us since Chapter 1!",
+        "commentsCount": 0,
+        "likesCount": 15,
+        "videoViewCount": 0,
+        "engagement_rate": 18,
+        "timestamp": "2025-09-06T14:46:40.411Z",
+        "ownerUsername": "santiagoviquez",
+        "platform": "Linkedin",
+        "content_format": "Post",
+        "tags": []
+    },
+    {
+        "url": "https://www.linkedin.com/posts/santiagoviquez_designing-a-cli-from-scratch-is-an-ontological-activity-7435629818580201472-Hy_4",
+        "caption": "Designing a CLI from scratch is an ontological exercise",
+        "commentsCount": 0,
+        "likesCount": 17,
+        "videoViewCount": 0,
+        "engagement_rate": 17,
+        "timestamp": "2026-03-06T10:18:16.071Z",
+        "ownerUsername": "santiagoviquez",
+        "platform": "Linkedin",
+        "content_format": "Post",
+        "tags": []
+    },
+    {
+        "url": "https://www.linkedin.com/posts/hazem-el-dabaa_documentation-never-stopped-a-pipeline-from-activity-7422364335685079041-4AVW",
+        "caption": "Documentation never stopped a pipeline from breaking.\n\nBad data shouldn’t sneak into dashboards.\n\nBut enforceable contracts can stop these issues in their tracks and prevent downstream impact.\n\nSoda 4.0 is officially live, and makes that the new default. It’s a major shift in how data teams protect trust.\n\n→ AI-powered contracts that are executable, enforceable, and versioned.\n→ Smarter automated monitoring that adapts to your data and detects issues early.\n→ A single source of truth where data expectations are defined, tested, and tracked.\n→ Alignment between business expectations and engineering execution.\n\nNo more scattered checks.\n\nNo more tribal knowledge and context lost between tools.\n\nAnd with shifting-left, no more surprises in prod.\n\n\nProud to be part of the team that made this happen!\n\nRead the official announcement here: https://lnkd.in/eVvBrdtq",
+        "commentsCount": 0,
+        "likesCount": 14,
+        "videoViewCount": 0,
+        "engagement_rate": 17,
+        "timestamp": "2026-01-28T23:20:18.869Z",
+        "ownerUsername": "hazem-el-dabaa",
+        "platform": "Linkedin",
+        "content_format": "Post",
+        "tags": []
+    },
+    {
+        "url": "https://www.linkedin.com/posts/santiagoviquez_everyones-morning-activity-7428954957703294976-itkw",
+        "caption": "Everyone’s morning",
+        "commentsCount": 0,
+        "likesCount": 14,
+        "videoViewCount": 0,
+        "engagement_rate": 17,
+        "timestamp": "2026-02-16T00:14:45.225Z",
+        "ownerUsername": "santiagoviquez",
+        "platform": "Linkedin",
+        "content_format": "Post",
+        "tags": []
+    },
+    {
+        "url": "https://www.linkedin.com/posts/santiagoviquez_taste-is-a-new-core-skill-ifykyk-activity-7429434915621879809-yrsV",
+        "caption": "taste is a new core skill\n\nifykyk",
+        "commentsCount": 0,
+        "likesCount": 16,
+        "videoViewCount": 0,
+        "engagement_rate": 16,
+        "timestamp": "2026-02-17T08:01:56.110Z",
+        "ownerUsername": "santiagoviquez",
+        "platform": "Linkedin",
+        "content_format": "Post",
+        "tags": []
+    },
+    {
+        "url": "https://www.linkedin.com/posts/santiagoviquez_last-year-we-decided-to-create-the-best-activity-7420393624259006465-v0hz",
+        "caption": "Last year, we decided to create the best tool for writing Data Contracts.\n\nNot just for engineers, but also for business users.\n\nLike any contract, data contracts are agreements. Agreements between engineers and the business.\n\nSo if we wanted to create the best way to write and enforce Data Contracts, we had to put ourselves in the shoes of these two very different personas, and the way they work.\n\nThe result is what you’re about to see in the video: a collaborative way to create Data Contracts.\n\nWe meet users where they are. Engineers run it as code. Business runs it in an interface. One shared workflow.\n\nHope you like it.\n\nLearn more at: https://lnkd.in/emJ2qi9p",
+        "commentsCount": 0,
+        "likesCount": 16,
+        "videoViewCount": 0,
+        "engagement_rate": 16,
+        "timestamp": "2026-01-23T09:15:04.270Z",
+        "ownerUsername": "santiagoviquez",
+        "platform": "Linkedin",
+        "content_format": "Post",
+        "tags": []
+    },
+    {
+        "url": "https://www.linkedin.com/posts/santiagoviquez_working-on-something-new-an-agentic-cli-activity-7427675655275757568-nqo4",
+        "caption": "Working on something new.\n\nAn agentic CLI extension that helps you with anything data quality related.\n\nPing me if you would like to have to get early access 👀",
+        "commentsCount": 0,
+        "likesCount": 14,
+        "videoViewCount": 0,
+        "engagement_rate": 14,
+        "timestamp": "2026-02-12T11:31:15.758Z",
+        "ownerUsername": "santiagoviquez",
+        "platform": "Linkedin",
+        "content_format": "Post",
+        "tags": []
+    },
+    {
+        "url": "https://www.linkedin.com/posts/santiagoviquez_weekends-are-for-talking-to-fun-agents-activity-7430945662235619328-PiHs",
+        "caption": "Weekends are for talking to fun agents.",
+        "commentsCount": 2,
+        "likesCount": 9,
+        "videoViewCount": 0,
+        "engagement_rate": 13,
+        "timestamp": "2026-02-21T12:05:06.171Z",
+        "ownerUsername": "santiagoviquez",
+        "platform": "Linkedin",
+        "content_format": "Post",
+        "tags": []
+    },
+    {
+        "url": "https://www.linkedin.com/posts/santiagoviquez_software-engineering-is-solved-activity-7435248306496376832-1-O6",
+        "caption": "software engineering is solved",
+        "commentsCount": 2,
+        "likesCount": 8,
+        "videoViewCount": 0,
+        "engagement_rate": 12,
+        "timestamp": "2026-03-05T09:02:16.502Z",
+        "ownerUsername": "santiagoviquez",
+        "platform": "Linkedin",
+        "content_format": "Post",
+        "tags": []
+    },
+    {
+        "url": "https://www.linkedin.com/posts/santiagoviquez_messydata-is-starting-to-pick-up-on-reddit-activity-7437075303908368384-Hncg",
+        "caption": "MessyData is starting to pick up on Reddit.\n\nAlways happy when Reddit feedback is sweet and wholesome 😂",
+        "commentsCount": 0,
+        "likesCount": 11,
+        "videoViewCount": 0,
+        "engagement_rate": 11,
+        "timestamp": "2026-03-10T10:02:06.629Z",
+        "ownerUsername": "santiagoviquez",
+        "platform": "Linkedin",
+        "content_format": "Post",
+        "tags": []
+    },
+    {
+        "url": "https://www.linkedin.com/posts/santiagoviquez_how-working-in-ai-feels-activity-7430562633554071552-hulE",
+        "caption": "How working in AI feels",
+        "commentsCount": 0,
+        "likesCount": 7,
+        "videoViewCount": 0,
+        "engagement_rate": 7,
+        "timestamp": "2026-02-20T10:43:05.017Z",
+        "ownerUsername": "santiagoviquez",
+        "platform": "Linkedin",
+        "content_format": "Post",
+        "tags": []
+    },
+    {
+        "url": "https://www.linkedin.com/posts/santiagoviquez_if-inventory-data-is-wrong-everything-downstream-activity-7425155150987804672-JLRs",
+        "caption": "If inventory data is wrong, everything downstream breaks: ordering, fulfillment, reporting.\n\nHere are the minimal data quality rules to add to an Inventory Levels table to make sure data is always reliable.\n\n𝐃𝐚𝐭𝐚𝐬𝐞𝐭-𝐥𝐞𝐯𝐞𝐥 𝐫𝐮𝐥𝐞𝐬:\n➤ Schema stability: Detect unexpected column additions, removals, or type changes early.\n➤ Data freshness: Ensure data is no more than 24 hours old using a freshness check.\n➤ Row existence: Confirm the dataset contains rows before it’s consumed.\n\n𝐂𝐨𝐥𝐮𝐦𝐧-𝐥𝐞𝐯𝐞𝐥 𝐫𝐮𝐥𝐞𝐬:\n➤ Required fields: fields like product_id, location_id, and last_updated_at must never be null.\n➤ Non-negative inventory values e.g; stock_available ≥ 0\n➤ Cross-field integrity checks: e.g; stock_reserved ≤ stock_on_hand\n\nThese checks prevent impossible inventory states from impacting ordering, fulfillment, and reporting.\n\nWant to see a data contract that enforces all of this automatically?\n\nCheck out the full data contract here: https://lnkd.in/ejxtAfNi",
+        "commentsCount": 0,
+        "likesCount": 4,
+        "videoViewCount": 0,
+        "engagement_rate": 7,
+        "timestamp": "2026-02-05T12:35:40.707Z",
+        "ownerUsername": "santiagoviquez",
+        "platform": "Linkedin",
+        "content_format": "Post",
+        "tags": []
+    },
+    {
+        "url": "https://www.linkedin.com/posts/sodadata_turn-collibra-policies-into-automated-data-activity-7361400552796106754-sxAf",
+        "caption": "Turn Collibra Policies into Automated Data Quality Checks with Soda\n\nOne of the hardest parts of data governance? Turning abstract policies into real, enforceable checks.\n\nToo often it takes multiple teams, tools, and manual steps before a policy becomes reality.\n\nJoin Mathisse De Strooper, Director of Customer Engineering at Soda, for a live session where you’ll see how to operationalize data quality so that Collibra policies automatically become Soda data quality checks.\n\nWhen: Tuesday, August 26th, 9:00 AM CDT / 4:00 PM CET\nWhere: Live on Zoom\n\nRegister here: https://lnkd.in/drJMtSRr",
+        "commentsCount": 0,
+        "likesCount": 4,
+        "videoViewCount": 0,
+        "engagement_rate": 7,
+        "timestamp": "2025-08-13T15:05:53.753Z",
+        "ownerUsername": "",
+        "platform": "Linkedin",
+        "content_format": "Post",
+        "tags": []
+    },
+    {
+        "url": "https://www.linkedin.com/posts/santiagoviquez_data-quality-shouldnt-depend-on-someone-activity-7439728991139328001-IUdd",
+        "caption": "Data quality shouldn't depend on someone noticing a problem.",
+        "commentsCount": 0,
+        "likesCount": 3,
+        "videoViewCount": 0,
+        "engagement_rate": 3,
+        "timestamp": "2026-03-17T17:46:54.968Z",
+        "ownerUsername": "santiagoviquez",
+        "platform": "Linkedin",
+        "content_format": "Post",
+        "tags": []
+    }
+]

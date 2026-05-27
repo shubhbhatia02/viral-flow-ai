@@ -1,0 +1,22 @@
+# Environment
+.env
+
+# Python
+.venv/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+
+# IDE
+.vscode/
+.idea/
+
+# MiKTeX / build artifacts
+*.aux
+*.log
+*.pdf
+
+# Sensitive PDFs in source
+src/agents/*.pdf

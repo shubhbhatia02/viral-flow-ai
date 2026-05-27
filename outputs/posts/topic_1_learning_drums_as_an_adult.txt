@@ -1,0 +1,71 @@
+# 🎬 PRODUCTION CARD: "Month 1 vs. Month 3"
+
+---
+
+**CONCEPT:** A side-by-side transformation showing the brutal reality of starting drums as an adult versus the small-but-real progress that keeps you hooked.
+
+---
+
+## HOOK (0-1.5s):
+- **Screen:** Shaky close-up of hands gripping drumsticks, clearly awkward — fingers wrong, grip too tight. Bold white text slams on screen: **"Adults shouldn't learn drums. They said."**
+- **Why it stops the scroll:** Confrontational claim + uncomfortable close-up creates instant "wait, what happens next" energy. Drummers AND non-drummers stop to argue or cheer.
+
+---
+
+## SHOT 1 (1.5-5s):
+- **Camera angle:** Phone propped on a stack of books on the snare/hi-hat side, angled slightly down — captures both hands AND face in frame
+- **What's happening:** You're playing a basic beat — but badly. Sticks bouncing wrong, kick drum missed, visible frustration on your face. Let it be ugly. Don't fix it.
+
+---
+
+## SHOT 2 (5-15s):
+- **Main content:** Hard cut. Same camera angle, same seat, same kit — but now you're locked in. Playing a clean, confident 8th-note groove. Not flashy. Just *solid*. Head nodding slightly. Body relaxed.
+- **Text overlays during this section:**
+  - At 5s: **"Month 1"** (bottom left, small, white) — flashes back briefly for 1 second over the bad clip if you use a split edit
+  - At 6.5s: **"Month 3"** (bottom left, same style) — appears as the good clip kicks in
+  - At 10s: **"same guy. different brain."** (centered, slightly larger)
+
+---
+
+## SHOT 3 (15-25s):
+- **Climax/payoff:** Zoom in slowly (digital zoom is fine) on your hands during the clean groove — the sticks moving rhythmically, relaxed grip visible. Then cut wide to show your full body: posture, foot on kick pedal working, the whole picture.
+- **Slow-mo:** Apply 0.5x slow motion to the final 3 seconds of the hand close-up in editing. Most phones shoot 240fps in slo-mo — use it here. It makes amateur playing look *cinematic*.
+- **Text overlay at 20s:** **"nobody's too old. you're just too early."**
+
+---
+
+## CLOSER (25-30s):
+- **Final shot:** Cut to black for exactly 1 second, then a single static frame — you sitting at the kit, sticks resting on snare, looking directly into camera. Still. Confident. No smile needed.
+- **Closing text overlay:** **"Week 1 of posting my progress 🥁"**
+
+---
+
+## SOUND:
+**Raw audio from the drums** — keep the real kit sound for authenticity. Layer underneath: a lo-fi or indie drum-driven track at **very low volume (15-20%)** so the actual drumming punches through. Search TikTok sounds for *"drum practice aesthetic"* or use a trending lo-fi beat currently on the Discover page. The contrast between the clunky Month 1 hits and the clean Month 3 groove IS the sound design.
+
+---
+
+## CAPTION:
+They said pick up guitar instead. I picked up the sticks at 28 and here's what 3 months looks like 🥁 progress > perfection.
+
+`#learndrums #adultlearner #drumsoftiktok #progressnotperfection #beginnerdrumslife`
+
+---
+
+## TEXT OVERLAYS (in order):
+1. **"Adults shouldn't learn drums. They said."** — 0s to 1.5s, bold white, centered
+2. **"Month 1"** — 1.5s to 5s, small white, bottom left
+3. **"Month 3"** — 5s to 10s, small white, bottom left
+4. **"same guy. different brain."** — 10s to 15s, medium white, centered
+5. **"nobody's too old. you're just too early."** — 20s to 25s, medium white, centered
+6. **"Week 1 of posting my progress 🥁"** — 27s to 30s, small white, centered over still frame
+
+---
+
+## FILMING TIPS:
+
+- **Phone position:** Vertical (9:16). Prop phone on a stack of books or use a $10 phone clip clamped to a mic stand — place it at **chest height**, angled slightly downward so both face and hands are visible at the same time. Don't zoom in too tight or you lose the context of the full kit.
+
+- **Lighting:** Film near a window with natural light hitting you from the **side** (not behind you — that creates silhouette). If filming at night, one ring light or even a lamp placed to your left at face level works. Avoid overhead lighting — it flattens everything and makes the video feel cheap.
+
+- **Pro tip:** Film the "Month 1" clip **second**, after you've warmed up — then deliberately play sloppy for the camera. Real bad playing is hard to fake convincingly when you've improved. Exaggerate the tension in your arms and the hesitation in your timing. The contrast sells the whole video.

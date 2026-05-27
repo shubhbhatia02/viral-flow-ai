@@ -1,0 +1,5 @@
+apify-client
+anthropic
+python-dotenv
+google-generativeai
+pydantic

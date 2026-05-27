@@ -1,0 +1,17 @@
+Everyone's talking about AI assistants. But here's what most people are missing — the real power isn't in the chat. It's in the system behind it.
+
+Last month, I connected Claude Code directly to my Obsidian vault. The result? I stopped losing ideas entirely.
+
+Here's what that actually looks like in practice.
+
+Claude Code reads my notes, finds connections I missed, and writes new linked entries — automatically. I run one command and my thinking gets organized, cross-referenced, and surfaced back to me when I need it.
+
+In 30 days, I went from a chaotic vault of 400+ orphaned notes to a living knowledge system that actively feeds my work.
+
+It's not about storing information. It's about building a system that thinks alongside you.
+
+Most people treat Obsidian like a digital filing cabinet. That's the mistake. Pair it with Claude Code and it becomes something closer to an external mind — one that remembers everything, connects the dots, and never sleeps.
+
+The setup took me under two hours. The leverage is permanent.
+
+If you want the exact workflow — the prompts, the folder logic, and the Claude commands I use daily — comment "BRAIN" below and I'll share the full breakdown.

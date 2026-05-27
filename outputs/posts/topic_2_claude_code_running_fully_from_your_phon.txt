@@ -1,0 +1,17 @@
+Most people think serious AI-assisted development requires a desk, a laptop, and a proper setup.
+
+But here's what most people are missing — Claude Code runs fully from your phone. No laptop. No IDE. Just your terminal app and a connection.
+
+I tested this during a two-hour flight with no Wi-Fi on a cached project. Reviewed pull request logic, refactored a module, and pushed three commits — all from my phone screen.
+
+It didn't just work. It changed how I think about when and where engineering happens.
+
+The constraint of a small screen forces you to give Claude sharper, more precise instructions. Turns out, better prompts produce better code. The limitation became the discipline.
+
+Shipping is no longer tied to your workstation. It is tied to your clarity of thought.
+
+The real unlock here is not the phone. It is the realization that the bottleneck was never the hardware — it was always how well you could articulate the problem.
+
+Treat Claude Code like a senior pair-programmer who works anywhere, not a tool that only lives on your desktop.
+
+Have you run Claude Code or any AI coding assistant from your phone? Drop your experience in the comments — I want to know what workflows people are actually building around this.

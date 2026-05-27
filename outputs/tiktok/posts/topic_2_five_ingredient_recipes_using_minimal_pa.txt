@@ -1,0 +1,77 @@
+# 🎬 PRODUCTION CARD: "5 Ingredients. One Pan. Dinner Done."
+
+---
+
+**CONCEPT:** A satisfying overhead speed-cook that proves a real dinner requires nothing more than what's already in your pantry.
+
+---
+
+## HOOK (0–1.5s)
+- **Screen:** Overhead shot of a bare counter with exactly 5 ingredients placed one by one — *thud, thud, thud, thud, thud* — each landing in rhythm
+- **Text overlay:** *"stop buying groceries you don't need"*
+- **Why it stops the scroll:** The bold claim triggers guilt + curiosity. Viewers think *"wait, what are they making?"* and can't leave before they find out
+
+---
+
+## SHOT 1 (1.5–5s)
+- **Camera angle:** Locked-off overhead (phone propped on a tall shelf or taped to a cabinet above the stove)
+- **What's happening:** Hand drizzles oil into pan, heat goes on, garlic hits the pan — immediate sizzle. All 5 ingredients are visible in the corner of the frame the entire time
+- **Text overlay:** *"pantry pasta 🍝"* fades in bottom-left
+
+---
+
+## SHOT 2 (5–15s)
+- **Main content:** Fast-cut speed cook — canned tomatoes crushed in by hand → pasta drops into boiling water → everything merges in the pan. Cuts are punchy, every 2–3 seconds, synced to the beat
+- **Text overlays during section:**
+  - *"1. pasta"*
+  - *"2. canned tomatoes"*
+  - *"3. garlic"*
+  - *"4. olive oil"*
+  - *"5. parmesan"*
+  *(Each label flashes on screen the moment that ingredient hits the pan)*
+
+---
+
+## SHOT 3 (15–25s)
+- **Climax:** The finished pasta gets twirled onto a fork in one slow, dramatic pull — **0.3x slow-mo** on the cheese pull or sauce drip
+- **Camera angle:** Switch to a low side-angle close-up (phone on counter, slightly below bowl level) for maximum food drama
+- **Reveal:** Steam rises. Golden light catches the olive oil sheen on the pasta
+- **Text overlay:** *"took 15 minutes."*
+
+---
+
+## CLOSER (25–30s)
+- **Final shot:** Creator's hand slides the bowl across the counter toward the camera — it fills the frame and cuts to black
+- **Closing text overlay:** *"you had everything you needed."*
+
+---
+
+## SOUND
+**Trending audio style:** Lo-fi hip-hop with a punchy kick drum so the ingredient reveals can sync to the beat — search *"aesthetic cooking beat"* on TikTok's sound library. Alternatively, use **raw audio** (sizzle, boil, the clink of a fork) with NO music for an ASMR-style version that performs equally well.
+
+---
+
+## CAPTION
+*Your pantry has been a 5-ingredient dinner this whole time 🍅 Full recipe in comments 👇*
+`#PantryRecipe` `#EasyDinner` `#CookingHacks` `#PastaRecipe` `#MealIdeas`
+
+---
+
+## TEXT OVERLAYS (In Order)
+1. *"stop buying groceries you don't need"* — 0s, large white bold, center frame
+2. *"pantry pasta 🍝"* — 3s, small lowercase, bottom-left corner, stays through Shot 2
+3. *"1. pasta"* — 5s
+4. *"2. canned tomatoes"* — 7s
+5. *"3. garlic"* — 9s
+6. *"4. olive oil"* — 11s
+7. *"5. parmesan"* — 13s
+8. *"took 15 minutes."* — 18s, medium white text, bottom center
+9. *"you had everything you needed."* — 27s, centered, slow fade-in
+
+---
+
+## FILMING TIPS
+
+- **Phone position:** Vertical (9:16). Use a **$10 overhead phone mount** clipped to a cabinet, or lean the phone against a tall cookbook for the overhead shots. Switch to tripod-on-counter for the slow-mo close-up in Shot 3
+- **Lighting:** Film during the day with a window to your side — natural light makes food look expensive. Turn off yellow overhead kitchen lights; they make food look flat
+- **Pro tip:** Film the ingredient *thud* sequence in one uncut take and keep your hand movements deliberate and slightly slower than feels natural — at 2x speed in edit it will look perfectly snappy, not rushed
